@@ -1,0 +1,45 @@
+{
+  "summary": "The team agreed to make the first deliverable a lightweight review draft and to log the blocker in the tracker. No specific action items were assigned.",
+  "action_items": [],
+  "decisions": [
+    {
+      "decision": "Lock the first deliverable as a lightweight review draft and hold the broader rollout for later.",
+      "evidence_turn_ids": [
+        6
+      ],
+      "evidence_id_valid": true,
+      "status": "confirmed",
+      "speakers": [
+        "Ava Rivera",
+        "Ivy Morris"
+      ],
+      "evidence": [
+        "[6] Ava Rivera: Then let us lock the first deliverable as a lightweight review draft, hold the broader rollout for later, and assign the recap to ops so the tracker stays current."
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "How to handle the scope disagreement between stakeholders.",
+      "evidence_turn_ids": [
+        3
+      ],
+      "evidence_id_valid": true,
+      "evidence": [
+        "[3] Lucas Rivera: The blocker I do not want us to hide is that two stakeholders still disagree on scope. If the follow-up ignores that, it will sound disconnected from reality."
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "qwen2.5:7b",
+    "turns": 8,
+    "chunks": 1,
+    "audit_chunks": 0,
+    "pre_postprocess_counts": {
+      "action_items": 0,
+      "decisions": 1,
+      "open_questions": 1
+    },
+    "postprocess_note": "Heuristic cleanup; model claims must still be manually verified."
+  }
+}

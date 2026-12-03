@@ -1,0 +1,79 @@
+{
+  "experiment": "AMI-derived 3-class summary-linked classification",
+  "task_note": "Labels originate from AMI summary links; not direct gold utterance-intent annotations. Qwen was zero-shot prompted, not trained on AMI.",
+  "model": "qwen2.5:7b",
+  "prompt_version": "ami_3class_zeroshot_v1",
+  "test_file": "data/benchmarks/ami_classification/test.csv",
+  "test_csv_sha256": "d15057ce3e45a47ee8b0aecf9e76af571cca655c9f5457fb132989dcd15c4795",
+  "n_test_examples": 212,
+  "label_order": [
+    "action",
+    "decision",
+    "other"
+  ],
+  "test_label_counts": {
+    "action": 52,
+    "decision": 80,
+    "other": 80
+  },
+  "predicted_label_counts": {
+    "other": 160,
+    "decision": 19,
+    "action": 33
+  },
+  "accuracy": 0.5094339622641509,
+  "macro_precision": 0.6562001594896332,
+  "macro_recall": 0.4971153846153846,
+  "macro_f1": 0.47362844127550013,
+  "weighted_f1": 0.4709223197569479,
+  "classification_report": {
+    "action": {
+      "precision": 0.6363636363636364,
+      "recall": 0.40384615384615385,
+      "f1-score": 0.49411764705882355,
+      "support": 52.0
+    },
+    "decision": {
+      "precision": 0.8947368421052632,
+      "recall": 0.2125,
+      "f1-score": 0.3434343434343434,
+      "support": 80.0
+    },
+    "other": {
+      "precision": 0.4375,
+      "recall": 0.875,
+      "f1-score": 0.5833333333333334,
+      "support": 80.0
+    },
+    "accuracy": 0.5094339622641509,
+    "macro avg": {
+      "precision": 0.6562001594896332,
+      "recall": 0.4971153846153846,
+      "f1-score": 0.47362844127550013,
+      "support": 212.0
+    },
+    "weighted avg": {
+      "precision": 0.6588200776383498,
+      "recall": 0.5094339622641509,
+      "f1-score": 0.4709223197569479,
+      "support": 212.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      21,
+      0,
+      31
+    ],
+    [
+      4,
+      17,
+      59
+    ],
+    [
+      8,
+      2,
+      70
+    ]
+  ]
+}

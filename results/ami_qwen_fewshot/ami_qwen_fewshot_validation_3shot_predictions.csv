@@ -1,0 +1,228 @@
+row_index,meeting_id,turn_id,speaker,text,true_label,predicted_label,correct
+0,ES2011b,558,D,Yeah yeah yeah.,other,other,True
+1,IS1008d,441,C,"Well you have no redesign not you personally, but in the project we have no redesign time and",decision,other,False
+2,ES2011b,624,A,"Uh then when we come back after lunch we'll have thirty minutes of individual work,",action,action,True
+3,IS1008b,559,B,"So I'm supposed to do the components concept,",action,action,True
+4,TS3006d,817,D,Yeah. The one.,other,other,True
+5,TS3006c,303,A,You did read the minutes I wrote?,other,action,False
+6,IS1008c,446,A,"An and the marketing strategy, that's very important, okay.",action,action,True
+7,IS1008c,456,A,"So, by next meeting, so, please come up with the the prototype, okay,",action,action,True
+8,IS1008d,481,B,"There might be some motion pictures that are coming out um that are coming out on D_V_D_ that uh they need to have a m special remote control to work with it,",decision,other,False
+9,TS3006d,705,B,"No, you have to scroll through the menu, before",other,action,False
+10,TS3006b,979,B,And I'm going to make a a nice menu uh with with pages and yeah.,other,action,False
+11,TS3004a,597,A,"I think this if you you have to n know if it's for s a T_V_, a D_V_D_ player, all that things.",action,action,True
+12,ES2011c,691,A,"Um, and working on the look and feel of the design and user interface design.",action,action,True
+13,ES2011b,249,A,"If you consider our budget, to h have speech recognition programmed in every single remote might be a little pricey.",decision,action,False
+14,ES2003c,496,B,"Um, looks like we're pretty much decided on some kind of flexible rubber.",decision,decision,True
+15,TS3004c,264,B,I'll I'll give you my design.,other,action,False
+16,TS3006a,343,A,And the Marketing uh Expert should come up with user requirements.,action,action,True
+17,ES2003a,245,B,"So we'll have to try and decide on some of the basic functionality,",action,decision,False
+18,TS3006b,463,A,And uh the corporate identity should be clear in the design of the remote control.,decision,action,False
+19,ES2011d,85,A,I guess we'd have to contact the company that makes them and see.,other,action,False
+20,TS3004d,287,D,"If we have enough place, uh then we can do that.",other,action,False
+21,TS3004a,612,A,"What's in the market,",action,other,False
+22,IS1008b,560,B,"Supposed to work on the user interface concept,",action,action,True
+23,TS3006d,328,D,So let's go for the plastic.,decision,decision,True
+24,ES2011a,349,A,User Interface Designer.,action,action,True
+25,TS3006c,998,C,So we're gonna work here? On this sketchboard?,action,action,True
+26,IS1008c,416,C,A customisable and,decision,other,False
+27,ES2003b,31,B,"Um also key is the corporate image should stay recognisable,",decision,decision,True
+28,ES2011b,109,C,"Oh function, I see it.",other,other,True
+29,ES2003b,627,B,And with the possibility of pushing down on the joystick to say okay?,decision,decision,True
+30,TS3006c,772,B,So that's blue.,other,other,True
+31,IS1008d,510,A,I think he can promote the the brand value and the product value.,action,action,True
+32,TS3004c,1301,A,"Can we just put it speech recognition in it as well,",decision,decision,True
+33,ES2011a,336,A,"The Industrial Designer,",action,other,False
+34,TS3006b,165,D,"But we can skip that because I saw the newsflash, and teletext is so outdated that it it's i should not be used uh any more in the future.",decision,decision,True
+35,ES2011a,340,A,Um is going to be looking more into the working design.,action,action,True
+36,TS3006c,1037,A,Just save it.,other,action,False
+37,IS1008c,431,A,"Maybe what you can do is uh, both of you, you can come up with the the prototype, okay, the model.",action,action,True
+38,ES2003c,665,B,"If they're buying it that often or they're maybe looking to replace something then, they've got a bit of free cash,",other,other,True
+39,IS1008b,562,B,And you're supposed to keep watching the trends.,action,action,True
+40,TS3004c,1011,C,But i i it should be round in in shape.,decision,decision,True
+41,TS3006b,923,A,The User Interface Designer can design a menu for all these function,action,action,True
+42,IS1008c,412,C,So the the advanced chip on print is what um what we've we've deci we've determined,decision,decision,True
+43,TS3006b,749,C,The mono stereo option?,other,other,True
+44,TS3006c,330,A,"So we only, we already decided that kinetic would be the choice for energy.",decision,decision,True
+45,TS3006c,342,A,Advanced chip. Okay.,decision,decision,True
+46,IS1008c,353,A,"Yeah, but we can get a production in, uh, countries like, uh, India",decision,action,False
+47,ES2003d,775,C,"She'd be like is this a remote control,",other,other,True
+48,TS3006c,982,A,You probably get a mail.,action,action,True
+49,TS3006a,471,A,Okay um Well,other,other,True
+50,TS3006b,312,D,"Yeah but uh the the newsflash also stated that it should control only one device, only your television.",decision,decision,True
+51,ES2011d,69,A,And the regular chip would be necessary for the more advanced iPod-like button.,other,decision,False
+52,ES2011d,411,C,"Although the broccoli is quite comfortable, I have to say,",decision,other,False
+53,TS3004b,754,D,But one you can't see,other,other,True
+54,ES2003d,313,D,The only new thing is the L_C_D_ on the remote now.,other,other,True
+55,IS1008b,531,B,So I don't have any questions.,other,other,True
+56,IS1008c,83,C,"You know uh, well you guys come from tropical countries so you can kinda think of some trees and some nice woods.",decision,other,False
+57,ES2011d,395,A,"I I personally don't think this is comfortable to to sit there, like it's an awkward position.",decision,other,False
+58,ES2011a,82,A,It's a cat.,other,other,True
+59,ES2003a,273,A,Something that just fits fits as comfortably as possible into the hand.,decision,other,False
+60,IS1008a,184,A,"Okay, so I think it's uh maybe if we can uh give me some kind of your uh the sales plan, okay, including the technical what uh she's going to talk to you within the team, okay, then it will help me to discuss with the management for further, okay, and put it in the the proper project plan.",action,action,True
+61,TS3004b,926,A,We definitely should use it. Um,decision,action,False
+62,TS3004d,403,A,"Yeah? Okay, cool.",other,other,True
+63,ES2011d,156,C,True's one and false is seven.,other,other,True
+64,TS3006d,1377,A,Okay. And copy this.,other,action,False
+65,TS3004b,211,D,"I I think we can speak, uh we can skip speech recognition uh directly,",decision,decision,True
+66,ES2003d,396,A,To put uh to keep the joystick in a good ergonomic position for it,other,decision,False
+67,IS1008c,84,C,"I think that people will might really want to design their own cases,",decision,decision,True
+68,ES2003c,623,B,You've got yourself and the Industrial Designer gonna be working quite closely at this stage,action,action,True
+69,TS3006b,781,D,I think it g it gets annoying.,other,other,True
+70,TS3004c,735,C,And and we can use the home station kind of thing.,decision,action,False
+71,ES2011d,440,D,And just have the colour match or something.,decision,decision,True
+72,ES2011d,42,C,And we will have to fit the battery case in there somehow.,other,action,False
+73,IS1008c,179,C,"Oh, I'm sorry.",other,other,True
+74,ES2011d,427,A,We we chose the shape or the sh shape could be whatever we wanted and then it would just be like a design on the rubber.,decision,decision,True
+75,IS1008d,529,A,And uh let's leave it to the Ed for later for once production is over,action,action,True
+76,TS3006c,1121,B,"Yeah the display,",other,other,True
+77,TS3006c,889,B,It's it's trendy okay.,other,action,False
+78,TS3006b,946,C,Uh all the functional uh aspects of the remote I think are in my department.,action,other,False
+79,TS3006d,31,A,Should we switch to a hand dynamo?,other,decision,False
+80,ES2003c,644,C,"Product evaluation, doesn't that come after actually seen a product prototype.",action,action,True
+81,ES2003c,733,B,Um looks like we're gonna need a maybe a kind of prototype in clay.,action,decision,False
+82,TS3006a,486,A,And it seems you get more information by email.,action,action,True
+83,TS3006c,651,C,Uh yeah. Yeah of course.,other,other,True
+84,TS3004c,1081,A,But maybe you can just round up the corners a bit.,decision,action,False
+85,TS3004a,599,A,"Also from a user, but all these things together.",other,action,False
+86,ES2011d,771,A,"'Cause I mean we've all we all kind of agreed our product is satisfactory, it fits the budget, and it's trendy.",decision,decision,True
+87,TS3006c,485,A,But I don't know if it's worth the effort.,other,other,True
+88,ES2003d,245,B,"As you can see here, for example, the battery really not very little choice in that one.",other,decision,False
+89,IS1008d,414,A,"So no more changes will be made, okay, in this the basic design.",decision,decision,True
+90,ES2011a,352,A,I guess that maybe the working design has also to do with like the physical feat like just the way it looks and the way it w,action,other,False
+91,ES2003d,355,B,I would say that it would seem like the general opinion is we're gonna keep the L_C_ display,decision,decision,True
+92,ES2011b,217,B,It's easy to implement.,decision,decision,True
+93,IS1008b,291,D,"If it's got simple remote speech remote uh control, like I said, louder, softer, change channel, on, off, remote, it goes beep beep,",decision,action,False
+94,TS3006a,340,A,Uh the User Interface Designer should specify the technical functions.,action,action,True
+95,TS3004c,700,B,Re recharger. Base station.,decision,action,False
+96,ES2011b,358,C,Let's see if I can,other,action,False
+97,IS1008b,376,A,"And uh if you want, I can coordinate, okay, to get some information,",action,action,True
+98,TS3006b,941,A,And I think you can concentrate more on the button placement and the placement of the uh screen itself on the,action,action,True
+99,TS3004c,752,A,We just make it plastic.,decision,decision,True
+100,ES2003a,280,A,"Something sort of sort of sl slightly sort of biomorphic in form,",decision,decision,True
+101,IS1008a,232,A,"And uh first of all with your user acceptance, okay, how it looks like and how it's going to be work in the market, okay,",action,other,False
+102,ES2003d,46,A,This design could be done with um with uh plastic casing.,decision,decision,True
+103,IS1008d,538,D,Thank you very much.,other,other,True
+104,TS3006c,969,A,But uh basically you two are going to work on the smartboard.,action,action,True
+105,IS1008c,411,D,Once we get a price on it then we can market it.,decision,action,False
+106,ES2011c,690,A,"Oh when we move on, you two are going to be playing with play-dough.",action,action,True
+107,TS3004d,1164,C,Fill in the questionnaire.,action,action,True
+108,ES2003c,729,B,Um you're gonna look at product evaluation.,action,action,True
+109,ES2011d,752,C,I guess it would be,other,other,True
+110,TS3004b,1200,A,You know what you have to do.,action,action,True
+111,TS3004d,519,C,Are w are we changing uh,other,action,False
+112,ES2011c,454,B,"You could do like the computers where they have like the grapefruit, apple machine and they have like the blueberry, like all the colours are named after fruits.",decision,other,False
+113,ES2011a,384,A,"So we'll be working on the user requirements, um",action,action,True
+114,ES2003b,488,A,"Um, if all you're replacing is one of the you know however many remotes you have in your living room, um you know you still need separate remotes for everything else.",other,decision,False
+115,IS1008d,220,A,"But anyhow, still we are under control, okay,",other,other,True
+116,TS3006c,974,A,You will do the evaluation.,action,action,True
+117,TS3006b,675,D,"So we put this on top, and then make the corporate logo",decision,action,False
+118,IS1008c,332,B,"Well, already the customisability is a really good sort of new gimmick.",decision,decision,True
+119,IS1008a,234,A,So then we can discuss about uh further things.,decision,action,False
+120,TS3004c,703,C,"Uh just just batteries, rechargeable batteries.",decision,decision,True
+121,ES2003c,662,B,"Something that's stylish,",other,other,True
+122,ES2003d,688,B,"And we can make it yellow,",decision,decision,True
+123,ES2011d,384,B,'cause some of these are not as easy to hold.,decision,other,False
+124,ES2011a,138,D,"Um, a lot,",other,other,True
+125,TS3006b,224,D,So the the logo has to be,decision,action,False
+126,ES2003a,246,B,"Um, how the user interface might work,",action,action,True
+127,ES2011b,555,C,"Like it could be a cool sort of you know, because it could be circular, you know, or something weird like that, just",decision,other,False
+128,ES2011b,604,C,"But I mean like to switch the fun so like to switch the function of the little circle disc, the touch pad.",other,action,False
+129,ES2003d,796,B,The ability to work on this project using the technology we've been presented with.,other,action,False
+130,TS3006b,1139,A,And I have to write very fast to make the minich min minutes.,action,action,True
+131,ES2003d,469,A,L let's say that and then we can have our special coloured case,decision,decision,True
+132,TS3004c,970,A,It ma it doesn't make a big difference.,other,other,True
+133,TS3004c,831,A,So the energy uh is the recharger.,decision,decision,True
+134,IS1008a,240,C,Would you mind um at the conclusion of our meeting could could you send us a copy of your slides?,action,action,True
+135,TS3004c,693,A,Is that still the,other,other,True
+136,IS1008c,402,C,Do you wanna take an action item to go find out?,decision,action,False
+137,IS1008d,333,C,"Whereas if you're in a store, you can't unless you're a highly imaginative person, you may not really know what it is you want,",other,other,True
+138,IS1008b,292,D,I can find my my remote without spending half a day looking for it and getting all upset,decision,other,False
+139,TS3004c,824,C,"But just in two D_, not in depth.",decision,other,False
+140,TS3004b,766,A,Maybe you have to uh put uh a small light around the button you push.,decision,action,False
+141,TS3004d,996,A,I think just I just write a final report.,action,action,True
+142,TS3006a,485,A,"Uh the use of the Industrial Designer can work on the working design, etcetera etcetera.",action,action,True
+143,TS3006d,1396,B,So you have to uh,other,action,False
+144,TS3006b,98,B,But it it's not clear what you have to to to type uh type in your presentation.,other,action,False
+145,ES2011b,625,A,"Um yeah, so think about the things we've discussed and bring some new ideas to our next meeting.",action,action,True
+146,TS3004c,691,A,"We still want to have a recharger, don't we?",decision,decision,True
+147,IS1008d,486,A,"Yes, the that of course uh I will convince the management to do that, okay.",action,action,True
+148,TS3004c,942,A,You can also put it here one butt and the other one there. Next to each other. back and forth.,other,action,False
+149,TS3004c,863,A,That's for the next one.,action,action,True
+150,TS3006c,22,C,"Yeah I think so. Yeah, conceptual design.",other,action,False
+151,ES2003b,208,B,Hear from the User Interface Designer now I think might be an idea.,other,action,False
+152,IS1008c,86,C,"And then they could submit their orders, kinda like you submit a custom car order, you know,",decision,action,False
+153,TS3006d,108,D,"Integrated scroll-wheel push-button, yeah.",decision,decision,True
+154,IS1008a,241,A,"Yes, I will. Yes.",action,action,True
+155,ES2011b,374,D,And I think it's quite nice to keep it like red.,other,decision,False
+156,TS3006c,987,A,Yeah but maybe you can do the evaluation you don't have to evaluate yet but you can make a procedure which to follow.,action,action,True
+157,ES2011c,635,A,I mean we're gonna use batteries right?,other,decision,False
+158,IS1008a,193,B,"I mean my job from what I understood was to look at the usability requirements and make sure that the product is usable, it's acceptable to the people who are gonna use it and look at the best ways to do that.",action,action,True
+159,IS1008a,231,A,"To come up with the functional design and uh to discuss with Ed, okay, and how it's going to be work,",action,action,True
+160,ES2003c,625,B,Looking from prototyping of some des description using clay.,action,action,True
+161,TS3006b,1073,D,"And then with these buttons, woa, y you navigate.",decision,action,False
+162,ES2011c,613,C,"The part that you, yeah, can change into the different, you know, trendy vegetables and fruits.",other,decision,False
+163,ES2003d,348,C,"That they're gonna charge us what is it, like this much money for three million if we're gonna buy three million components,",other,decision,False
+164,TS3006a,418,D,"Um therefore we have to to do some internet search. For example for um well what kind of applications do current remote controls support, and what are f featur features of uh current and future televisions?",action,action,True
+165,IS1008c,444,A,"Then meantime you can come up with the price, how much it's cost as extra for uh the display.",action,action,True
+166,IS1008d,314,B,"In fact, we should sell through Amazon,",decision,action,False
+167,TS3006c,1239,D,Oh. We better make we better make it like this. Eventually.,other,action,False
+168,IS1008b,167,C,"'Cause, for example, in the unbreakable thing, doing something plastic would be harder,",decision,decision,True
+169,ES2011d,789,A,So I guess we're supposed to write final reports.,action,action,True
+170,IS1008a,181,A,"And how we are going to compete in the market, okay, in the the technically, or in the sales wise, okay, the commercial wise, okay.",action,decision,False
+171,IS1008c,378,A,"But uh le let's decide first about the components concept and uh interface concept, okay,",decision,decision,True
+172,ES2011b,263,B,Um so probably like a radio signal like on a on a cell phone.,decision,decision,True
+173,TS3004a,614,A,Uh what kind of uh buttons do you have.,action,action,True
+174,IS1008b,366,D,That's kinda cute.,other,other,True
+175,TS3006b,311,B,"But if you want to to use your your video recorder or something else, you should use use an uh an advanced option.",other,action,False
+176,ES2003b,333,D,"Oh, yeah Um,",other,other,True
+177,TS3006d,1053,A,That was the last one. That was that.,other,other,True
+178,TS3006c,214,D,I guess we can only choose one.,other,decision,False
+179,ES2011a,382,A,"Marketing, right. Um.",action,other,False
+180,IS1008b,409,A,"And uh, so",other,other,True
+181,ES2011c,475,A,And on that hard plastic thing you can change either the colour or the fruit or vegetable that's on there.,decision,decision,True
+182,IS1008d,98,C,And you don't wanna let go of either one.,other,other,True
+183,TS3004c,860,B,Uh I_D_ and U_I_D_ work together on prototype drawing on smart board.,action,action,True
+184,ES2011b,623,A,"Um so everyone's gonna go finish their questionnaire,",action,action,True
+185,ES2011b,224,C,"So then our target age group would be the nineteen to thirty five range,",decision,decision,True
+186,ES2003b,644,B,Do we incorporate the idea of trying to f locate the remote control again via a beeping noise?,decision,decision,True
+187,ES2011b,560,D,"Because, the other thing, I didn't tell you all my presentation, is that people find it find that it's a big waste of time to have to learn how to use your remote",other,other,True
+188,ES2003b,600,B,"And the up and down for volume,",other,decision,False
+189,TS3006a,336,A,This industrati Industrial Designer should produce a working design.,action,action,True
+190,TS3004a,592,D,"Um for m for me uh the Marketing Expert, the user requirements uh specification, do I need to think as a user,",action,action,True
+191,ES2003b,624,B,"We could maybe even go as far as saying power button, small joystick, L_C_D_,",decision,action,False
+192,ES2003b,29,B,Teletext has become outdated due to the populat popularity of the internet.,decision,decision,True
+193,TS3004b,1182,A,We just keep it one level then?,decision,decision,True
+194,TS3004b,1161,A,"Uh when you use teletec teletext, you can press a green or a red button to go to the next one, or to go to the previous one.",decision,other,False
+195,IS1008d,380,B,We probably should do some market tests uh once we have the prototypes and do some orders and things like that and test-market it.,decision,action,False
+196,ES2011c,265,C,It doesn't seem that you would need anything besides pow,other,action,False
+197,ES2011c,537,C,"Oh so so you're saying the squishy part's like detachable,",decision,other,False
+198,TS3004b,797,B,Then then won't Then you won't see it.,other,action,False
+199,TS3004c,1028,A,"Yeah, five. Let's give five.",decision,action,False
+200,TS3004c,1026,D,Uh and how many uh fronts uh fronts do we put on the market then?,decision,decision,True
+201,ES2011a,202,A,Maybe we should design couches that have the remote control in the side arm.,other,decision,False
+202,IS1008b,370,A,"Uh if you need some uh the technical feedback, or some training, okay, about uh this facility, especially for the speech recognition, I can recommend you some companies like uh Intel or I_B_M_,",action,other,False
+203,ES2003a,77,C,Oh. Oh oh,other,other,True
+204,TS3006d,227,B,With with one uh integrated button we can uh do the whole menu thing.,decision,action,False
+205,ES2003b,30,B,Remote control should only be used for the T_V_. Um due for uh time to market and possibly also cost issues.,decision,decision,True
+206,ES2011d,779,D,Okay we have to fill in all this stuff.,action,action,True
+207,TS3006b,153,C,By the way my T_V_ doesn't have an equ equaliser but,other,other,True
+208,IS1008c,418,B,"What about the buttons, would Would the buttons be wood too, or",decision,other,False
+209,ES2011d,514,B,But it'd be on one of the sides probably.,other,decision,False
+210,ES2011b,390,B,"Yeah, I never think to hold something down.",other,other,True
+211,TS3004b,750,A,"We can make the normal one also a normal light. Not a LED light, but as a normal one.",decision,decision,True
+212,ES2011b,418,C,"Like it's not that hard, you know.",other,other,True
+213,TS3006c,749,D,So you have something like,other,other,True
+214,TS3006c,970,A,Next thirty minutes to design something so,action,action,True
+215,TS3006c,54,A,Here we go again.,other,other,True
+216,TS3006d,1154,A,Otherwise it uh doesn't function uh so well.,other,action,False
+217,TS3004c,276,B,I think we should um,other,decision,False
+218,TS3004a,332,A,I think it's,other,other,True
+219,TS3006c,332,A,Uh the case would be doubly curved. So,decision,decision,True
+220,TS3006d,1510,A,"Yeah, I have still ten minutes to finish the report.",action,action,True
+221,ES2011a,353,C,So technical function.,action,action,True
+222,ES2011b,565,D,"Um, what other buttons were there?",other,action,False
+223,IS1008b,144,A,"If you can add other facility, other feature, like uh unbreakable.",decision,action,False
+224,ES2011c,692,A,And you're gonna be doing protu product evaluation.,action,action,True
+225,ES2003d,227,B,"Is that we might have to go with plastic and some kind of solid design,",decision,decision,True
+226,IS1008d,101,C,It can be on the side somewhere.,decision,decision,True

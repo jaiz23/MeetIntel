@@ -1,0 +1,26 @@
+Emma: Thanks, everyone. Today we need to settle the pilot-demo scope and identify the remaining tasks.
+Sarah: The login API works in staging, but the password-reset endpoint returns a confusing error message.
+Emma: Sarah, can you update the password-reset error message before Monday, November 30?
+Sarah: Yes. I will fix the endpoint and push the change to staging by Monday, November 30.
+Priya: After Sarah deploys that fix, I will connect the updated error message to the web form by Tuesday, December 1.
+Mike: I will test the password-reset flow in Chrome and Safari by Wednesday, December 2, after both changes reach staging.
+Emma: For the pilot, do we need social login?
+Sarah: I recommend email-and-password login only. Social login would delay us.
+Emma: Agreed. Our decision is email-and-password login only for the pilot. Social login is out of scope.
+Priya: The dashboard also has a broken mobile layout. I will fix the navigation spacing by Monday, November 30.
+Mike: Once Priya fixes the layout, I will add one mobile smoke test by Wednesday, December 2.
+Alex: Should we host the pilot on AWS or Azure?
+Sarah: I suggest AWS because our staging scripts already run there.
+Emma: That is a proposal, not a decision. We need the cost estimate first.
+Alex: I will compare AWS and Azure hosting costs and share the estimate by Tuesday, December 1.
+Emma: The hosting provider remains undecided until we review Alex's estimate.
+Mike: We still need a demo dataset. Who can prepare sample customer records?
+Priya: I will create ten fictional customer records by Tuesday, December 1. No real customer data will be used.
+Sarah: Should notifications be sent by SMS and email?
+Emma: I propose email notifications only for the pilot. Does anyone disagree?
+Mike: Agreed. Email only will keep the test scope manageable.
+Emma: Confirmed: the pilot will use email notifications only. SMS notifications are deferred.
+Alex: Who will operate the production deployment on demo day?
+Emma: We have not assigned a deployment owner. We will decide that after choosing the hosting provider.
+Mike: I will send the consolidated QA checklist by Wednesday, December 2.
+Emma: I will circulate these meeting notes tonight, November 26, with our actions and decisions.

@@ -1,0 +1,53 @@
+# Local environments and Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Large weights and third-party raw/preprocessed corpora
+models/
+data/raw/
+data/processed/
+
+# Temporary and experimental outputs
+results/**
+!results/ami_lr_metrics.json
+!results/ami_distilbert_metrics.json
+!results/ami_qwen_metrics.json
+!results/ami_qwen_predictions.csv
+!results/ami_qwen_fewshot/
+results/ami_qwen_fewshot/*
+!results/ami_qwen_fewshot/*_metrics.json
+!results/ami_qwen_fewshot/*_predictions.csv
+*.before_*
+*.bak
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.ipynb_checkpoints/
+models/
+data/raw/
+*.gguf
+*.safetensors
+*.pth
+*.pt
+*.joblib
+*.zip

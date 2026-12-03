@@ -1,0 +1,129 @@
+{
+  "experiment": "AMI-derived 3-class summary-linked classification",
+  "note": "No question class; not directly comparable to QMSum 4-class labels.",
+  "train_count": 848,
+  "validation_count": 227,
+  "test_count": 212,
+  "validation": {
+    "accuracy": 0.6872246696035242,
+    "macro_precision": 0.6944066100458054,
+    "macro_recall": 0.6912313432835822,
+    "macro_f1": 0.6907186661769452,
+    "classification_report": {
+      "action": {
+        "precision": 0.7611940298507462,
+        "recall": 0.7611940298507462,
+        "f1-score": 0.7611940298507462,
+        "support": 67.0
+      },
+      "decision": {
+        "precision": 0.6263736263736264,
+        "recall": 0.7125,
+        "f1-score": 0.6666666666666666,
+        "support": 80.0
+      },
+      "other": {
+        "precision": 0.6956521739130435,
+        "recall": 0.6,
+        "f1-score": 0.6442953020134228,
+        "support": 80.0
+      },
+      "accuracy": 0.6872246696035242,
+      "macro avg": {
+        "precision": 0.6944066100458054,
+        "recall": 0.6912313432835822,
+        "f1-score": 0.6907186661769452,
+        "support": 227.0
+      },
+      "weighted avg": {
+        "precision": 0.6905817798367118,
+        "recall": 0.6872246696035242,
+        "f1-score": 0.6866826321339522,
+        "support": 227.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        51,
+        9,
+        7
+      ],
+      [
+        9,
+        57,
+        14
+      ],
+      [
+        7,
+        25,
+        48
+      ]
+    ],
+    "label_order": [
+      "action",
+      "decision",
+      "other"
+    ]
+  },
+  "test": {
+    "accuracy": 0.6745283018867925,
+    "macro_precision": 0.6906266372927149,
+    "macro_recall": 0.6855769230769231,
+    "macro_f1": 0.6819970477632443,
+    "classification_report": {
+      "action": {
+        "precision": 0.7547169811320755,
+        "recall": 0.7692307692307693,
+        "f1-score": 0.7619047619047619,
+        "support": 52.0
+      },
+      "decision": {
+        "precision": 0.6122448979591837,
+        "recall": 0.75,
+        "f1-score": 0.6741573033707865,
+        "support": 80.0
+      },
+      "other": {
+        "precision": 0.7049180327868853,
+        "recall": 0.5375,
+        "f1-score": 0.6099290780141844,
+        "support": 80.0
+      },
+      "accuracy": 0.6745283018867925,
+      "macro avg": {
+        "precision": 0.6906266372927149,
+        "recall": 0.6855769230769231,
+        "f1-score": 0.6819970477632443,
+        "support": 212.0
+      },
+      "weighted avg": {
+        "precision": 0.6821618748988371,
+        "recall": 0.6745283018867925,
+        "f1-score": 0.6714431987256855,
+        "support": 212.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        40,
+        9,
+        3
+      ],
+      [
+        5,
+        60,
+        15
+      ],
+      [
+        8,
+        29,
+        43
+      ]
+    ],
+    "label_order": [
+      "action",
+      "decision",
+      "other"
+    ]
+  }
+}

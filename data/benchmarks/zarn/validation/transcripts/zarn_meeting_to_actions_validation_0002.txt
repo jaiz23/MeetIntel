@@ -1,0 +1,8 @@
+Mia Nguyen: We need a tighter plan for campaign planning. Right now the draft is too broad for the review window on 2026-04-24.
+Ivy Diaz: I agree. The team can react faster if the first deliverable is just a lightweight review draft instead of the full package.
+Ava Morgan: The blocker I do not want us to hide is that the approver wants fewer review rounds. If the follow-up ignores that, it will sound disconnected from reality.
+Noah Patel: From the production side, the cleanest move is to keep one proof beat visible and remove every extra branch that needs another approval pass.
+Ivy Diaz: That works for me, but the recap has to keep the first review under 30 minutes. I do not want a message that reads more resolved than we are.
+Mia Nguyen: Then let us lock the first deliverable as a lightweight review draft, hold the broader rollout for later, and assign the recap to ops so the tracker stays current.
+Ava Morgan: I will send a recap with one next step and propose a short review before 2026-04-22. I will also log the blocker explicitly in the tracker.
+Noah Patel: I will prepare the scoped cut once the revised brief lands. If scope expands again, I want that called out in the notes rather than assumed away.

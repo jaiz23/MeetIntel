@@ -1,0 +1,12 @@
+{
+  "source_dataset": "zarnite/zarn-meeting-to-actions",
+  "split": "validation",
+  "examples": 3,
+  "speaker_turns": 24,
+  "ids": [
+    "zarn_meeting_to_actions_validation_0000",
+    "zarn_meeting_to_actions_validation_0001",
+    "zarn_meeting_to_actions_validation_0002"
+  ],
+  "reference_origin": "generated, Zarnite-team-reviewed; not natural recorded meetings"
+}

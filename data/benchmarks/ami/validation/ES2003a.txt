@@ -1,0 +1,299 @@
+B: Okay, well
+B: I think we're ready to begin.
+B: Right,
+B: My name's Adam Duguid,
+B: We're here because of real reaction,
+B: Um, we have in the group
+C: Oh,
+C: Ebenezer Ademesoye.
+C: Would you like me to spell that?
+C: S
+B: Um, yeah,
+B: Go for it mate.
+C: Um, N_E_Z_
+B: N_ E_ Z_.
+C: E_R_.
+B: Ebenezer.
+B: And your role is?
+C: I'm the Marketing Expert.
+B: You're the Marketing Expert, okay.
+B: Next we have?
+D: Tarik Rahman. T_A_R_I_K_.
+B: T_ R_ I_ K_.
+B: And your role in this is?
+D: Industrial Designer.
+B: Industrial Designer.
+B: And, lastly we have?
+A: Uh, Dave Cochrane.
+B: And you're going to be the User Interface,
+A: User Interface Defin Designer, yes.
+B: Is it?
+B: Designer. Okay.
+B: Right.
+B: This is the agenda for today's meeting. As you can see, w opening, acquaintance, tool training, project plan discussion, and closing.
+B: Um, we already got n through opening, and partially through acquaintance.
+B: So,
+B: The reason we're here, we're gonna design a new remote control,
+B: As you probably all know.
+B: The very broad overview is original, trendy, and user-friendly.
+B: Course, we'll have to go into a bit more um detail than that,
+B: But uh personally I think that the original is gonna be a very key aspect to this design.
+B: Um, there's a lot of remote controls out there anyway,
+B: So we're gonna need something that's really gonna set it apart.
+B: This is how today seems to be going to work.
+B: We're gonna have the three kay phases,
+B: As you've probably already been told,
+B: The functional, architectural, and the detailed design. Um
+B: First one's gonna be covering the user requirement spec, technical functions, working design.
+B: Second seems to be conceptual components, properties, materials,
+B: And the last one is a detailed analysis of our design so far.
+B: Of course, you've all got the similar emails, I believe,
+B: Right.
+B: What can I say?
+B: Ebenezer, you wanna have a you wanna draw your favourite animal?
+C: Sure.
+C: Whiteboard.
+C: 'Kay.
+C: S
+C: Okay.
+C: I will make this quick,
+C: Since we don't have much time.
+C: Um. 'Kay, so
+C: It's not the best picture in the world.
+C: Here we have an elephant.
+C: First point, begins with an E_, same like Ebenezer.
+C: Also, elephants have a very good memory, much like myself,
+C: And I can't remember
+C: Back when I used to live back in Nigeria,
+C: But I think I used to have a pet elephant.
+C: So
+C: Elephants are big, strong and gentle,
+C: And they have great memories,
+C: And they begin with the letter E_, just like Ebenezer.
+B: Brilliantly done.
+C: Thank you.
+B: Thank you.
+B: Tarik, would you like to have a shot at a bit of artistry?
+D: .
+C: Oh. Oh oh
+B: Oh, um,
+B: You can clip them to your belt.
+D: Do we take them off?
+C: I think you ga
+D: Oh right,
+D: Okay.
+B: You should also l um have your the lapel mic on as well.
+C: The little
+D: Ah-ha.
+C: The the
+C: Oh that's good,
+C: We can clip them on.
+C: Okay.
+C: Yeah,
+D: Now
+D: Where do I put the
+C: Just um somewhere
+B: Yep,
+B: The, it's just across there,
+B: That's it.
+B: Yep.
+D: Is this supposed to be clipped as well?
+C: I think so.
+B: Yeah.
+B: It'll follow you
+B: If you
+C: Yeah. There you go.
+B: You can probably just stick it in your pocket for now,
+B: I wouldn't worry too much.
+B: Should have good range.
+D: Uh, destroying your elephant here.
+D: Uh, here we have a tiger. Uh
+D: I've always loved tigers.
+D: They're just
+D: They're big, they're biggest cats,
+D: Uh I did a project on cats in the wild
+D: When I was a kid
+D: And uh it was my favourite cat,
+D: Just 'cause it was looks the best, the stripes, orange.
+D: My dad used to talk about
+D: He's from Bangladesh
+D: So he used to tell me all about them
+D: When he was
+D: When I was a kid.
+D: And uh they're just the most feared of of uh animals in the wild.
+D: So uh
+D: That's why I like them.
+D: Didn't say an anything about me really
+D: But
+B: Excellent,
+B: Thank you very much.
+B: Dave, if you'd like to uh have a dash.
+A: Um Um, the monkey, um.
+A: The one f uh
+A: In fact this is a somewhat oblique reference
+A: In fact to
+A: Uh well
+A: My
+A: I have a three uh three y year old daughter
+A: Who h who who who is affectionately known as Miss Monkey.
+A: Um, monkeys have attitude.
+A: Which I think is a good thing.
+A: And I mean fr and from uh from the point of view of sort of the study of human evolution they and other primates are terribly interesting.
+A: Um, so I like monkeys.
+A: And and th th th th thi thi this one seems to have perhaps more attitude than most.
+B: Cheers.
+B: Hardly what I'd call the best drawing in the world
+B: But it'll do for now.
+B: Also not quite as feared as your average tiger,
+B: But uh cats are one of my favourite animals,
+B: They're very independent,
+B: They're snotty as hell at the best of times,
+B: And uh, what can you say, you got to love those qualities in an animal.
+B: Right.
+B: I think we've all managed to master the whiteboard there by looks of it,
+B: So,
+B: On to it.
+B: Project finance. As you can see, twelve point five Euros per unit.
+B: That's not a terrible lot as far as I'm aware,
+B: And we're hoping to sell them for twenty five.
+B: If we're aiming for fifty million Euros we're gonna have to be selling an awful lot of them.
+C: Oh,
+C: That was profiting,
+C: That was an amount, so that's the amount made,
+B: Yep.
+C: Okay.
+B: Well,
+B: Fifty million,
+B: And if you're making twelve point five Euros on each one, then, awful lot need to be sold.
+C: Yeah.
+B: Okay.
+B: Now we better actually just get on with the uh the meat of the project.
+B: So
+B: I'm gonna guess that we've all used remote controls.
+B: Any ideas of where you think a new remote control could go into this market?
+A: Well,
+A: One thing I'm aware of is, th there uh um at the sort of v very high price end of the market there's there's a em emerging market for sort of touch screen L_C_D_ remotes
+A: That can be uh programmed in m much more sophisticated ways than sort of conventional models,
+A: So you get the sort of you get um you
+A: You can redesign the interface to your own needs,
+A: You can programme in macros,
+A: And you get a much greater degree
+A: Um um I mean you get in these sort of three in one, five in one, whatevers,
+A: But you can get integration between the different uh the the the diff the different things that it's designed to control, to a much greater extent,
+A: And you can have one uh you know one macro to turn the uh you know turn the T_V_ to the right channel, get the uh re uh rewind the tape in the V_C_R_ and get it to play once it's rewound, for instance.
+B: Okay.
+A: Um b it occurs to me there might be a niche for uh for a remote that aimed towards some of that sort of functionality but using a just conventional push button design.
+A: And therefore putting it into a um well much lower price bracket.
+B: Okay,
+B: Yeah, tha that's true,
+B: With the price range we're looking at, going for a touch screen would probably be possibly out of our
+A: Absolutely prohibitive,
+B: Yeah.
+A: Yeah.
+C: Oh.
+B: But you think uh again something to control multiple units in uh a simple fashion.
+A: Yeah,
+A: I mean I wouldn't like to say you g
+A: I mean you get ones that you can switch between multiple units,
+A: But something that could um operate between multiple units in a more integrated fashion.
+A: Some
+A: And ideally something into which it would have some at least limited facility for um running macros.
+B: Would the the idea something along the lines of, one on button would turn on say the video recorder, the T_V_, maybe the sound system as well, all in one go, is that kind of
+A: For instance,
+A: Um let's say oh oh um, or um you know
+A: You pr uh you press uh say the play button for the D_V_D_ player and it turns the T_V_ on and onto the right channel as well, um
+B: Okay, that sounds like a a good strong idea. Um
+C: 'Kay
+B: Any takes on this?
+C: Well
+C: Um I've noticed that uh gaming c is becoming quite popular with television,
+C: Um when I was younger
+C: We used to e play games using our cable, using the cable subscribed the cable providers,
+A: Mm-hmm.
+C: But our remote controls would get worn out really easily,
+C: And the remote control was not a great kind of keyboar, um keypad, for playing games.
+C: So perhaps one that was more um
+B: Okay.
+C: Specialised for game playing or interactive television.
+C: They they've recently brought out this new remote control,
+C: For people to set their favourite channels, or um to record things.
+C: Instead of people entering in what time things start, you simply stri slide a bar to say what time it begins,
+C: And slide another bar to say what time it ends,
+B: Okay.
+C: You know that's
+B: Yeah
+B: I've heard
+B: I've seen the bar-code design before,
+D: Mm.
+B: Yeah.
+A: Mm-hmm.
+C: Yeah,
+C: It's it's taken out the
+C: Y you don't have to be uh really clever to use a remote control.
+C: I think for gaming, you know you want you want some big buttons for up, down, left and right, shoot.
+C: Uh, you wanna be able to change angles in interactive television,
+C: So you need buttons to change the television angle, the camera angles and stuff like that.
+B: Okay, well
+D: 'Kay.
+B: We're beginning to run out of time now,
+B: So,
+C: Yeah.
+B: We've got a couple of ideas,
+B: We can
+B: We'll have to work fast,
+B: Um, alright
+B: As you can see we've got thirty minutes until the next meeting,
+B: So we'll have to try and decide on some of the basic functionality,
+B: Um, how the user interface might work,
+B: That'll be a key aspect especially if the idea of um some kind of macros facility
+B: Because you have to program it,
+B: You have to have a lot of response back, or at least some kind. Um
+A: Mm-hmm.
+B: And we're gonna maybe n try and have to figure out
+C: What the user wants uh.
+B: What the user wants, yes.
+C: Okay.
+B: Um, right.
+B: Has anybody got anything they'd like to add at this stage, anything they think that might have been missed so far?
+D: Well
+D: When you're talking about gaming and stuff,
+D: Do you think they should have some sort of stick on it, rather than buttons?
+C: Oh. Okay,.
+D: Like uh control pads, you know of games,
+D: But
+C: Mm-hmm.
+D: Or is that a bit ridiculous?
+B: I I don't see why not,
+B: Almost everybody is probably used to a console by now,
+B: And all of them incorporate small keypads on them,
+B: In fact even the mobile phones these days are beginning to use them as well,
+B: So it's probably an interface that most people are used to. Um
+D: Yeah.
+B: And that could allow n easy navigation, used as a joystick as well.
+A: Mm-hmm. The other key feature that uh that would be a good idea built into it is t is is to make something you know fairly sort of ergonomic,
+A: Something that just fits fits as comfortably as possible into the hand.
+A: But of course, uh al al also allows for the possibility of a more sort of slightly unconventional or attractive uh sha shape for it overall,.
+B: Okay.
+B: So,
+B: Small, stylish, and something that's just a little different.
+A: A curve,
+A: Mm-hmm.
+A: Something sort of sort of sl slightly sort of biomorphic in form,
+A: Uh which it would need to be to sort of conform to the shape of the hand more efficiently anyway.
+B: Okay.
+B: That's definitely something that we should be able to do quite easily.
+B: I would I would have hoped so anyway.
+B: Um, right.
+B: I'd say we finish this one up,
+B: We get started,
+B: I'll get in,
+B: I'll write up what we've um kind of quickly done,
+B: And I'll get that out to everybody.
+C: 'Kay.
+B: Yeah?
+C: So.
+B: Okay.
+D: .
+C: .
+B: Um, as far as I'm aware we leave the microphones here, um unless we get told otherwise,
+B: And just take the laptops with us.

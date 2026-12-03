@@ -1,0 +1,114 @@
+{
+  "example_id": "zarn_meeting_to_actions_validation_0000",
+  "benchmark_split": "validation",
+  "dataset_label_type": "generated_team_reviewed_benchmark_starter",
+  "meeting_context": {
+    "brand": "Glowforge Labs",
+    "meeting_type": "retrospective",
+    "meeting_date": "2026-05-12",
+    "channel": "conference room review",
+    "objective": "Use the meeting to narrow the first deliverable for retrospective without losing the proof or hiding blockers.",
+    "participants": [
+      {
+        "name": "Ava Rivera",
+        "role": "creative lead"
+      },
+      {
+        "name": "Ivy Morris",
+        "role": "stakeholder"
+      },
+      {
+        "name": "Lucas Rivera",
+        "role": "operations owner"
+      },
+      {
+        "name": "Isla Kim",
+        "role": "editor"
+      }
+    ],
+    "source_artifacts": [
+      "Glowforge Labs working brief",
+      "Glowforge Labs approval thread",
+      "Glowforge Labs review tracker"
+    ]
+  },
+  "action_items": [
+    {
+      "owner": "Ava Rivera",
+      "role": "creative lead",
+      "task": "Revise the retrospective brief around a lightweight review draft.",
+      "due_date": "2026-04-20",
+      "depends_on": "None"
+    },
+    {
+      "owner": "Isla Kim",
+      "role": "editor",
+      "task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+      "due_date": "2026-04-22",
+      "depends_on": "Updated brief from Ava Rivera"
+    },
+    {
+      "owner": "Ivy Morris",
+      "role": "stakeholder",
+      "task": "Confirm whether the proposed review window works for the approval group.",
+      "due_date": "2026-04-20",
+      "depends_on": "Internal stakeholder availability"
+    },
+    {
+      "owner": "Lucas Rivera",
+      "role": "operations owner",
+      "task": "Send the recap and log unresolved blockers in the tracker.",
+      "due_date": "2026-04-21",
+      "depends_on": "Meeting notes finalized"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Use a lightweight review draft as the first deliverable.",
+      "reason": "It shortens the review burden and makes feedback easier to collect.",
+      "owner": "Ava Rivera"
+    },
+    {
+      "decision": "Push the broader rollout to the next wave after the first scoped pass.",
+      "reason": "The team wants proof and alignment before expanding scope.",
+      "owner": "Ivy Morris"
+    },
+    {
+      "decision": "Keep the recap practical and do not imply launch timing yet.",
+      "reason": "The stakeholder explicitly pushed back on vague or inflated language.",
+      "owner": "Lucas Rivera"
+    }
+  ],
+  "open_questions": [
+    "Does the approval group want one review slot or two options?",
+    "Which proof beat is non-negotiable in the first scoped pass?",
+    "What would force the project back into broader scope before the first review?"
+  ],
+  "reference_summary": {
+    "executive_summary": "The team aligned on using a lightweight review draft for the retrospective workstream so the project can move without reopening full scope. They agreed that two stakeholders still disagree on scope is still live, so the follow-up has to stay honest about what is unresolved while still making the next review easy to accept.",
+    "stakeholder_temperature": "practical and forward-moving",
+    "blockers": [
+      "two stakeholders still disagree on scope",
+      "The broader rollout is intentionally deferred until the first scoped pass is reviewed."
+    ],
+    "why_scope_changed": "The group wanted a first deliverable that can be reviewed quickly without another full decision cycle."
+  },
+  "reference_variants": [
+    {
+      "label": "executive recap variant",
+      "rationale": "Acceptable when the summary compresses more aggressively but keeps the same blocker and next-step fidelity.",
+      "outputs": {
+        "summary_style": "shorter executive recap",
+        "followup_tone": "more concise and stakeholder-friendly"
+      }
+    },
+    {
+      "label": "ops-heavy recap variant",
+      "rationale": "Acceptable when the response foregrounds owners, due dates, and tracker hygiene over prose polish.",
+      "outputs": {
+        "summary_style": "action-led recap",
+        "followup_tone": "more operational and checklist-oriented"
+      }
+    }
+  ]
+}

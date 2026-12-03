@@ -1,0 +1,77 @@
+{
+  "dataset": "Jvachier/meeting-notes-extractive-v1, config=ami, revision=v1.1",
+  "task": "3-class summary-linked action/decision/other classification",
+  "IMPORTANT": "Labels are DERIVED from AMI human extractive-summary links, not manually assigned action/decision/question/other utterance intent. Short utterances <3 words filtered. No question class.",
+  "splits": {
+    "train": {
+      "count": 848,
+      "labels": {
+        "decision": 300,
+        "other": 300,
+        "action": 248
+      },
+      "meetings": 97,
+      "candidates": {
+        "action": {
+          "available": 248,
+          "sampled": 248
+        },
+        "decision": {
+          "available": 917,
+          "sampled": 300
+        },
+        "other": {
+          "available": 33046,
+          "sampled": 300
+        }
+      }
+    },
+    "validation": {
+      "count": 227,
+      "labels": {
+        "other": 80,
+        "decision": 80,
+        "action": 67
+      },
+      "meetings": 20,
+      "candidates": {
+        "action": {
+          "available": 67,
+          "sampled": 67
+        },
+        "decision": {
+          "available": 195,
+          "sampled": 80
+        },
+        "other": {
+          "available": 7160,
+          "sampled": 80
+        }
+      }
+    },
+    "test": {
+      "count": 212,
+      "labels": {
+        "action": 52,
+        "decision": 80,
+        "other": 80
+      },
+      "meetings": 20,
+      "candidates": {
+        "action": {
+          "available": 52,
+          "sampled": 52
+        },
+        "decision": {
+          "available": 204,
+          "sampled": 80
+        },
+        "other": {
+          "available": 6839,
+          "sampled": 80
+        }
+      }
+    }
+  },
+  "seed": 42
+}

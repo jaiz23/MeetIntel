@@ -1,0 +1,8 @@
+{
+  "action_items": [
+    {"task": "Implement the login API", "owner": "Sarah", "deadline": "Thursday"},
+    {"task": "Test the authentication module", "owner": "Mike", "deadline": null}
+  ],
+  "decisions": [{"decision": "Use PostgreSQL", "status": "confirmed"}],
+  "open_questions": [{"question": "Who will manage deployment?"}]
+}

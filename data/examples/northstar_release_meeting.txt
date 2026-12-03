@@ -1,0 +1,160 @@
+John: Thanks, everyone. This is the Northstar customer portal release readiness meeting on November 26, 2026. We have nine people here, and the purpose is to make decisions, identify owners, and leave with a realistic launch plan rather than another vague status update.
+Emma: From the product side, our target is a limited beta on December 10. The portal needs account sign-in, case creation, searchable help articles, and a way for customers to see ticket status. Anything beyond that is a possible later release.
+Sarah: The backend is mostly functional, but the authentication refresh endpoint still returns inconsistent error messages. It is not ready for external users yet.
+Mike: QA has thirty-four open test cases. Eleven are blocked by the refresh-token issue, so fixing that one endpoint will unlock a lot of coverage.
+Priya: The frontend works on desktop, but the mobile case-submission form scrolls under the keyboard on smaller screens. We also haven't verified screen-reader labels for all form fields.
+Alex: Infrastructure is deployed to staging. Production exists as an empty environment, but no production deployment has been approved.
+Daniel: Security review is incomplete, and we should not treat a green staging demo as permission to launch.
+Nina: Analytics events are firing, but some case-created events are missing the customer account identifier. That affects funnel reporting.
+Olivia: Support needs an escalation playbook. If the beta users can't create cases, they will contact our regular support team and expect immediate answers.
+John: Good. We'll go topic by topic. Let's agree on clear commitments and avoid implying that an idea is a decision.
+Emma: First, what is the beta audience? Sales asked for all customers in the Midwest, but that seems too broad for the first week.
+Olivia: I'd prefer a small cohort of twenty volunteer customers. They already know we're testing the product and have a dedicated support contact.
+Emma: Agreed. Let's make the first beta cohort twenty opted-in customers, not the entire region.
+John: Confirmed. The beta cohort is twenty opted-in customers, selected through the existing pilot program.
+Olivia: I'll send the final list of twenty pilot accounts to Emma by December 1, and I'll flag any customers who have opted out.
+Emma: Thanks. I'll review and approve that list by December 2 so the team knows exactly who can access the beta.
+Sarah: For account access, do we support social sign-in in the first version? We have email and password implemented, but social providers add testing effort.
+Emma: Social sign-in is useful, but it is not a launch requirement. Let's ship email-and-password sign-in only for this beta.
+John: Confirmed. Social sign-in moves to a later roadmap discussion and should not appear as a December 10 commitment.
+Daniel: I support that scope. We also need a decision on session expiration; the current staging session lasts fourteen days.
+Sarah: I propose a seven-day session for beta users, but I want Daniel's review before we lock it in.
+Daniel: Seven days might be fine, but I haven't checked our risk standard. Please leave that as a proposal rather than a confirmed policy.
+John: Agreed. Session duration is unresolved until the security review; nobody should say seven days was approved.
+Sarah: On the refresh-token bug, I will correct the endpoint and normalize its error responses by November 30.
+Mike: Once Sarah's fix is merged into staging, I'll rerun all eleven blocked authentication cases and report pass or fail by December 2.
+Sarah: For clarity, the bug fix is mine, and Mike owns the regression run. I don't want those to appear as one combined task.
+John: Exactly. Keep the dependency in the report: QA retest follows the backend fix reaching staging.
+Priya: The login page currently shows a generic error for an expired session. I can update the message after Sarah confirms the backend error codes.
+Sarah: I'll send Priya the final backend error-code mapping by November 30, together with the refresh-token fix.
+Priya: Then I commit to updating the frontend session-error messages by December 2.
+Emma: That resolves the login experience. Does anyone object to cutting passwordless login from beta?
+Olivia: No objection. Support documentation currently covers email and password only.
+John: Confirmed: passwordless login is out of scope for the initial beta. We'll revisit it after collecting feedback.
+John: Next, let's discuss the case-submission form and accessibility.
+Priya: I'll fix the mobile keyboard overlap in the case form by December 1. I already have a reproducible test on an iPhone-sized viewport.
+Mike: I can test that fix on the device matrix after it lands. Priya, will December 2 work for you?
+Priya: Yes, assuming the fix makes staging by the evening of December 1.
+Mike: I'll complete cross-device verification of the case form by December 3, dependent on Priya's change being deployed to staging.
+Daniel: Accessibility is separate from functional testing. Do we know whether the form's labels are announced correctly by VoiceOver?
+Priya: Not yet. I will audit the input labels and keyboard focus order by December 3 and document the remaining accessibility issues.
+Emma: Are we willing to ship with a known critical accessibility defect?
+John: No. Confirmed: a critical keyboard-navigation or screen-reader blocker prevents beta release, even if the rest of the form works.
+Priya: That seems reasonable. I am not committing to fix an unknown number of defects today; the audit will identify them first.
+Olivia: Please share any known user-facing limitations with support before the launch review, even if they turn out to be nonblocking.
+Priya: I'll give Olivia an accessibility findings summary by December 4 after the audit.
+John: Moving on to help articles. The beta needs searchable articles, but we haven't agreed whether search should include old archived content.
+Emma: I suggest searching current published articles only. Archived articles contain outdated screenshots and could confuse customers.
+Olivia: I agree. Archived help articles should not be discoverable through the new portal search.
+John: Confirmed. Search indexes only current published knowledge-base articles for the beta.
+Nina: The indexer can filter on the article status field. I'll implement that status filter and run a sample search check by December 2.
+Mike: I'll add ten search test queries, including a check that archived content does not show up, by December 3.
+Sarah: There is also an optional synonym dictionary for search. It could improve matching, but we don't have usage data yet.
+Emma: Let's not add a synonym dictionary this week. We can assess it after the beta based on zero-result search queries.
+John: Confirmed. Synonym expansion is deferred beyond the initial beta, not assigned for implementation now.
+Nina: Speaking of analytics, the missing account identifiers are a real problem. Without those, we can't distinguish a broken onboarding path from duplicate events.
+John: Nina, can you own the case-created event fix?
+Nina: Yes. I'll correct the case-created payload to include the account identifier by December 1, subject to Daniel approving the field's privacy treatment.
+Daniel: I'll review that event payload for data minimization and send Nina an approval or requested changes by November 30.
+Nina: Thanks. I won't ship the event change before Daniel's review is complete.
+Emma: We should not put email addresses or case descriptions in analytics events. Those fields are unnecessary for our funnel.
+Daniel: I agree. Confirmed: analytics events may include internal account IDs but not email addresses or free-text case descriptions, provided the ID treatment passes my review.
+John: Note the distinction: the field restrictions are approved, while the particular case-created payload still needs Daniel's review.
+Nina: I'll prepare a beta funnel dashboard showing sign-in, case-created, and case-viewed events by December 7 after the payload fix is validated.
+Emma: Could we also track the number of social sign-in clicks?
+Nina: There won't be a social sign-in entry point in this beta, so that metric wouldn't be meaningful.
+Emma: Good catch. That's not an action item. Remove it from the beta metrics list.
+John: Let's turn to test coverage and release gating.
+Mike: Our automated regression suite takes about forty minutes. Some tests are flaky because they depend on shared staging records rather than isolated fixtures.
+Sarah: Could we make the test data deterministic before the final release candidate?
+Mike: Yes. I'll replace the shared staging records with isolated test fixtures for the five flaky cases by December 4.
+Alex: I can provide a dedicated staging database snapshot for those fixtures. Mike, do you actually need me to create something?
+Mike: No, not yet. I can generate the fixtures from our existing sandbox. Please don't assign Alex a task for the database snapshot.
+John: Good distinction. A possible offer is not a committed assignment.
+Mike: I'll publish the beta regression results, including unresolved blockers and coverage, by December 8.
+Emma: What is our minimum passing threshold for the release? Ninety-five percent of test cases seems reasonable.
+Daniel: A percentage alone is insufficient. One critical authentication failure should block launch even if ninety-nine percent pass.
+John: Confirmed: beta release requires no open critical security or authentication defects, plus all defined release-blocking tests passing. We're not adopting a ninety-five percent threshold.
+Mike: Understood. I'll mark the release-blocking cases explicitly in the test report.
+John: That marking is part of Mike's existing December 8 regression report, not an extra deliverable.
+Alex: For deployment, staging is stable, but our current rollback procedure takes manual command-line steps. I'd prefer a scripted rollback for safety.
+Emma: Is scripted rollback necessary before the beta, or can we rely on the current manual runbook?
+Alex: For twenty customers, the existing manual runbook is workable. I propose documenting a rehearsal, but I'm not ready to promise a script before launch.
+John: The scripted rollback stays a proposal. We are not approving a new rollback tool for this release.
+Alex: I will run one staging rollback rehearsal using the existing runbook by December 7 and record the recovery time.
+Daniel: That rehearsal should include a check that session tokens are invalidated as expected when services restart.
+Alex: Yes, I'll include token invalidation in the rehearsal notes.
+John: Who is responsible for the actual production deployment on December 10?
+Alex: I can operate the deployment, but I need the formal change approval and the on-call coverage schedule first. I am not accepting ownership yet.
+Emma: Then deployment ownership is pending until the December 8 launch review. Let's be explicit about that.
+John: Agreed. Deployment owner remains unassigned; we will make the decision at the launch review.
+Daniel: On security, we need to check authorization boundaries. A user must never see another account's support case.
+Sarah: The API now filters by account ID, but we haven't tested attempts to modify the ID in requests.
+Daniel: I'll perform an authorization and cross-account access review by December 4 and record any high-severity findings.
+Mike: If Daniel finds defects, will Sarah fix them before the release candidate?
+Sarah: I'll triage any confirmed high-severity authorization defects within one business day of Daniel reporting them. Fix dates will depend on the actual issue; please don't invent a fixed deadline for unknown defects.
+John: Fine. Record that as a conditional triage commitment, not a guarantee that all hypothetical defects are fixed by a particular day.
+Daniel: We also need a privacy retention policy for uploaded case attachments. The legal team hasn't responded.
+Olivia: Do we need attachments in the beta? Support could handle them through the existing secure channel.
+Emma: Agreed. Let's disable attachment uploads for the first beta, rather than launch with an unresolved retention policy.
+John: Confirmed: no attachment uploads in beta. The retention policy decision can happen later.
+Priya: I'll hide the attachment upload control in the frontend by December 2.
+Mike: I'll verify that the attachment upload API is unavailable to beta users by December 3, not just hidden in the interface.
+Sarah: I will disable attachment upload endpoints for beta accounts in staging by December 2. Mike's API test can run after that.
+John: Good. We need both frontend and backend restrictions, since hiding a control isn't sufficient.
+Olivia: Moving to support readiness, our agents need a consistent way to distinguish beta issues from normal tickets.
+Emma: Could we add a new priority field in the portal for beta tickets?
+Olivia: That would complicate this release. I prefer a simple internal beta tag in our existing support system.
+John: Confirmed. Support will use an internal BETA-PORTAL tag. We won't add a customer-visible priority field.
+Olivia: I'll publish the escalation playbook and tag instructions by December 4, then train the five pilot support agents on December 7.
+Emma: Great. Who sends the welcome note to pilot customers?
+Olivia: I'll draft the welcome email by December 3. Emma, can you approve the text before it goes out?
+Emma: Yes. I'll approve or request edits to the welcome email by December 4.
+John: We can send it only after the launch go/no-go decision. No one should imply that the email has been approved to send today.
+Olivia: Understood. I am drafting it, not sending it yet.
+Nina: What will our success criteria be for the first week? I can report sign-ins and submitted cases, but an arbitrary target might mislead us.
+Emma: I propose that at least fifteen of twenty pilot users sign in during the first week, but I want to discuss that with support before treating it as a success threshold.
+John: So the fifteen-of-twenty target is proposed, not confirmed. We'll settle it at the December 8 launch review.
+Nina: I'll prepare a first-week metrics definition document for Emma by December 7, including event definitions and caveats about small sample sizes.
+Emma: Thanks. One more product question: should we allow customers to delete their own cases?
+Sarah: We don't have deletion support in the API. Adding it now would require authorization and audit changes.
+Daniel: And a deletion function introduces retention and audit requirements we haven't reviewed.
+Emma: Then the self-service deletion feature is not approved for beta. We can revisit it later.
+John: Confirmed. Case deletion is excluded from the beta feature set; it is not an engineering action item for this release.
+Alex: I'd like to ask about monitoring. The uptime dashboard exists, but alert notifications currently go only to my personal phone.
+John: That's a risk. We need a shared on-call destination.
+Alex: I'll route critical portal alerts to the shared on-call channel by December 3 and test a sample notification.
+Olivia: Will support receive alerts directly too?
+Alex: Not initially. Support can contact on-call through the escalation playbook; changing that route would need another decision.
+John: Confirmed. Engineering's shared on-call channel is the first alert destination; support uses the playbook for escalation.
+Mike: I need a stable release candidate for the final tests. When can we freeze feature changes?
+Emma: I suggest December 7 for feature freeze. That would leave time for regression results by December 8.
+John: Agreed. Confirmed: feature freeze is December 7 at 5 PM local time. Only release-blocking fixes after that, with approval.
+Sarah: I can work with that. The refresh-token fix and beta attachment restrictions are already scheduled earlier.
+Priya: Same here. My accessibility audit could surface noncritical fixes after freeze, but those should be documented instead of silently added.
+Daniel: Who approves emergency changes after freeze?
+John: I propose that I approve them with Daniel for security-related changes, but I want the release manager's sign-off before we finalize this process.
+Alex: That's still pending, then. We shouldn't treat the approval chain as confirmed.
+John: Correct. Emergency change approval ownership remains unresolved until the launch review.
+Emma: Let's check whether any customer data migration is required.
+Nina: No migration is needed for the pilot. Accounts are already present in the identity service, and cases will start in the new portal only.
+John: Confirmed: no historical case data migration for the beta. That reduces scope significantly.
+Olivia: Existing support cases still remain visible in the old support system, correct?
+Emma: Yes. Customers will be told that the new portal shows only cases created during the beta.
+Olivia: I'll make that limitation explicit in the welcome email draft, along with the support contact route.
+John: Before we close, let's revisit the launch decision and critical path.
+Mike: Critical path is Sarah's authentication fix, followed by my blocked-case retest, the security authorization review, and full release-blocking regression.
+Daniel: Correct. We also need the final decision on session duration and an answer about attachment retention before expanding beyond beta, though attachments are disabled for this launch.
+Emma: Product's go/no-go review is scheduled for December 8. I will lead that review with John, Daniel, Mike, Alex, and Olivia present.
+John: Yes. The December 8 review will decide whether we proceed with the December 10 limited beta. That is a scheduled future decision, not approval to launch today.
+Sarah: Just to restate, I own the refresh endpoint fix, the error-code mapping, the beta attachment endpoint restriction, and conditional triage of confirmed high-severity authorization bugs.
+Priya: I own the mobile form fix, frontend error messaging, accessibility audit and findings summary, and hiding the attachment upload control.
+Mike: I own the auth retest, cross-device case-form verification, archived-search coverage, flaky-fixture cleanup, beta regression report, and verification of the attachment API restriction.
+Nina: I own the search status filter, the privacy-approved case-created analytics fix, the funnel dashboard, and the metrics definition document.
+Alex: I own the rollback rehearsal and shared alert routing. I do not own production deployment yet.
+Olivia: I own the pilot account list, escalation playbook and agent training, and welcome email draft. I am not sending the email before the go/no-go decision.
+Emma: I own approval of the pilot account list and welcome email copy. I'll also lead the go/no-go review; the beta itself remains conditional.
+Daniel: I own the analytics privacy review and authorization review. Seven-day sessions are still only a proposal.
+John: Thanks. We have confirmed several scope decisions, but session duration, emergency change approvals, deployment ownership, and go/no-go are still open. Please preserve those distinctions in the meeting notes.
+Emma: One last housekeeping point: if you find an issue that wasn't discussed here, raise it in the project channel rather than adding an unreviewed commitment to the minutes.
+John: Meeting adjourned. I'll circulate the notes, and we'll use the agreed evidence and deadlines to check progress at the December 8 review.

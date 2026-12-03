@@ -1,0 +1,10 @@
+John: We need to finish the login API before the review.
+Sarah: I'll implement the login API.
+John: Can you finish it by Thursday?
+Sarah: Yes, I can deliver it Thursday.
+Mike: I'll test the authentication module after Sarah finishes the login API.
+John: Should we use MongoDB or PostgreSQL?
+Sarah: I recommend PostgreSQL.
+John: Agreed. We have decided to use PostgreSQL.
+Mike: Who is going to manage deployment?
+John: We will decide the deployment owner next meeting.

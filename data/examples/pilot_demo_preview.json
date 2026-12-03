@@ -1,0 +1,179 @@
+{
+  "summary": "The meeting discussed and assigned tasks for the pilot-demo scope, including fixing error messages, updating the web form, testing the password-reset flow, and preparing a demo dataset.",
+  "action_items": [
+    {
+      "task": "Fix the password-reset error message",
+      "evidence_turn_ids": [
+        3,
+        4
+      ],
+      "evidence_id_valid": true,
+      "owner": "Sarah",
+      "deadline": "Monday, November 30",
+      "dependency": null,
+      "status": "assigned",
+      "evidence": [
+        "[3] Emma: Sarah, can you update the password-reset error message before Monday, November 30?",
+        "[4] Sarah: Yes. I will fix the endpoint and push the change to staging by Monday, November 30."
+      ]
+    },
+    {
+      "task": "Connect the updated error message to the web form",
+      "evidence_turn_ids": [
+        5
+      ],
+      "evidence_id_valid": true,
+      "owner": "Priya",
+      "deadline": "Tuesday, December 1",
+      "dependency": "password-reset error message fixed",
+      "status": "assigned",
+      "evidence": [
+        "[5] Priya: After Sarah deploys that fix, I will connect the updated error message to the web form by Tuesday, December 1."
+      ]
+    },
+    {
+      "task": "Test the password-reset flow in Chrome and Safari",
+      "evidence_turn_ids": [
+        6
+      ],
+      "evidence_id_valid": true,
+      "owner": "Mike",
+      "deadline": "Wednesday, December 2",
+      "dependency": "password-reset error message and web form updated",
+      "status": "assigned",
+      "evidence": [
+        "[6] Mike: I will test the password-reset flow in Chrome and Safari by Wednesday, December 2, after both changes reach staging."
+      ]
+    },
+    {
+      "task": "Fix the dashboard mobile layout",
+      "evidence_turn_ids": [
+        10
+      ],
+      "evidence_id_valid": true,
+      "owner": "Priya",
+      "deadline": "Monday, November 30",
+      "dependency": null,
+      "status": "assigned",
+      "evidence": [
+        "[10] Priya: The dashboard also has a broken mobile layout. I will fix the navigation spacing by Monday, November 30."
+      ]
+    },
+    {
+      "task": "Add one mobile smoke test",
+      "evidence_turn_ids": [
+        11
+      ],
+      "evidence_id_valid": true,
+      "owner": "Mike",
+      "deadline": "Wednesday, December 2",
+      "dependency": "mobile layout fixed",
+      "status": "assigned",
+      "evidence": [
+        "[11] Mike: Once Priya fixes the layout, I will add one mobile smoke test by Wednesday, December 2."
+      ]
+    },
+    {
+      "task": "Compare AWS and Azure hosting costs",
+      "evidence_turn_ids": [
+        15
+      ],
+      "evidence_id_valid": true,
+      "owner": "Alex",
+      "deadline": "Tuesday, December 1",
+      "dependency": null,
+      "status": "committed",
+      "evidence": [
+        "[15] Alex: I will compare AWS and Azure hosting costs and share the estimate by Tuesday, December 1."
+      ]
+    },
+    {
+      "task": "Prepare ten fictional customer records",
+      "evidence_turn_ids": [
+        17,
+        18
+      ],
+      "evidence_id_valid": true,
+      "owner": "Priya",
+      "deadline": "Tuesday, December 1",
+      "dependency": null,
+      "status": "assigned",
+      "evidence": [
+        "[17] Mike: We still need a demo dataset. Who can prepare sample customer records?",
+        "[18] Priya: I will create ten fictional customer records by Tuesday, December 1. No real customer data will be used."
+      ]
+    },
+    {
+      "task": "Send the consolidated QA checklist",
+      "evidence_turn_ids": [
+        25
+      ],
+      "evidence_id_valid": true,
+      "owner": "Mike",
+      "deadline": "Wednesday, December 2",
+      "dependency": null,
+      "status": "assigned",
+      "evidence": [
+        "[25] Mike: I will send the consolidated QA checklist by Wednesday, December 2."
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Use email-and-password login only for the pilot",
+      "evidence_turn_ids": [
+        8,
+        9
+      ],
+      "evidence_id_valid": true,
+      "status": "confirmed",
+      "speakers": [
+        "Emma",
+        "Sarah"
+      ],
+      "evidence": [
+        "[8] Sarah: I recommend email-and-password login only. Social login would delay us.",
+        "[9] Emma: Agreed. Our decision is email-and-password login only for the pilot. Social login is out of scope."
+      ]
+    },
+    {
+      "decision": "The pilot will use email notifications only, and SMS notifications are deferred",
+      "evidence_turn_ids": [
+        22
+      ],
+      "evidence_id_valid": true,
+      "status": "confirmed",
+      "speakers": [
+        "Emma",
+        "Mike"
+      ],
+      "evidence": [
+        "[22] Emma: Confirmed: the pilot will use email notifications only. SMS notifications are deferred."
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "Who will operate the production deployment on demo day?",
+      "evidence_turn_ids": [
+        23
+      ],
+      "evidence_id_valid": true,
+      "evidence": [
+        "[23] Alex: Who will operate the production deployment on demo day?"
+      ]
+    }
+  ],
+  "metadata": {
+    "model": "qwen2.5:7b",
+    "turns": 26,
+    "chunks": 1,
+    "audit_chunks": 1,
+    "pre_postprocess_counts": {
+      "action_items": 10,
+      "decisions": 3,
+      "open_questions": 2
+    },
+    "postprocess_note": "Heuristic cleanup; model claims must still be manually verified."
+  }
+}

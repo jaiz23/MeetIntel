@@ -1,0 +1,849 @@
+meeting_id,turn_id,speaker,text,label,label_provenance,original_zone,importance,annotation_caveat
+ES2002b,804,A,"Then I don't think rechargeable is something we should you know, we really need to care about.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,516,A,"Yellow it's nice and bright,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005d,578,A,We have three three two two,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004d,332,B,I'd give it a six,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,695,A,"Then basically, you two are gonna be working together on this.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009b,1180,A,"Oh you always have in the centre an Okay button, for your menu.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007a,299,C,"But the the functions that we're sure that we want are that it can control the T_V_,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008a,349,A,I'll just attach it to an email.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005c,798,A,"So that that spongy latex rubber everything feel,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009c,568,C,And maybe kind of have a round remote control,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008d,1174,B,"But we were able to do it regardless,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012d,304,A,I think it's the best solution to make those cu custom covers for the design aspect,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010d,559,A,"And now we're gonna complete the final questionnaire and meeting summary,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012b,1159,A,Draw us up some some designs of of possible,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011c,984,A,Um I guess you two have to figure that out.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002c,693,B,I would say no need for a talk-back.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005c,563,A,"And something we forgot, maybe,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003c,733,D,"Tha tha that was the main point, I think, from the trend in fashion.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012a,121,A,Draw us a technical animal.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005b,715,C,"But you also forget to buy batteries,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002c,766,B,I know we're gonna have like rubber buttons,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,314,A,The shape of it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009d,775,D,"If you don't have the money, you can't make it.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,530,A,"Okay. Yeah, this that's that's very good.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003b,312,C,Just think of the problem.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016c,567,A,"Basically just be working on the prototype, uh we'll accomplish your other two actions.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007a,168,D,Market range internationally sold.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008d,1157,A,I've never seen it before in a remote control.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011a,193,A,"We uh we will focus this internationally,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,934,A,And you'll be evaluating the product.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010b,515,A,"And the speech recognition could be part of the lost and found device, too.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008c,856,A,"Th in that way we have like only the numbers, the power button, skip and volume, and then uh uh ten uh rem",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008a,460,A,I'm gonna wri uh write some stuff down,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010c,752,A,'Kay. And you're gonna do some product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006c,804,B,"And then make the colour of the main remote the colour like vegetable colours, do you know?",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005a,102,C,So you do the looking around at other remote controls.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009c,1011,B,Ah the logo should be on the top I think.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016a,47,B,Um so we're pretty much working together obviously on the design front here. Okay.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008a,316,A,"Um the User Interface Designer, that's for. Technical functions, I guess like keeping in mind the buttons thing, the size of the buttons.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1000a,602,B,"Um you will be working on on technical function design, so",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015c,488,A,So we have that taken care of.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006b,840,C,And you're watching trends to see how we go,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002b,739,B,"Um because I mean it it's tried and tested intra-red,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002b,879,B,"Um User Interface Designer gonna be thinking about our user interface,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002c,608,C,"Um so a p sort of larger bit sits in your hand, and then you got maybe another bubble at the top for just any other function you need.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005a,484,A,We're starting to close.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012b,1526,C,"Uh let's give this uh a name, and not like some vague serial number that no one understands, like with cars.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007c,692,A,From you Catherine wi your y y you know you're gonna be working on the the look and feel design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008c,832,A,So we have the basic.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000c,640,C,"Yeah we we can give a preference to them,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005a,250,A,You are going to try to to find the user requirements f uh for the remote control.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007c,8,C,I'm participant two.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008c,793,A,"But wha th our basic idea y I mean, you gonna we're probably gonna have like two type of materials, like the d d b the plastic uh enclosure and then the the pads that surround it.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007c,725,A,So we know for definite we know we've we've now got some definite things going on.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009c,819,A,Figure out how probably best to lay out this idea of this simple design with the voice recognition built in and also this kind of drop down or s on the side kind of menu options simple.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006d,985,D,Yeah. Maximum is maximum.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015c,933,A,"And um the user interface design, so this is where the trendy stuff comes in.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007d,576,C,So let's go back to our laboratory and,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006d,712,D,This would be,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,712,A,Um and you're gonna be working on the product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008b,868,A,Market trend wa watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002d,812,C,"And it would probably help to um have l sort of a cumulative effect of we have ideas and we come back and then the ideas are still in discussion, you know,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000c,798,B,You two will be together w working on a o on two prototypes,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2016c,255,B,But there are certain restrictions to certain materials.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010c,80,D,"I mean it could be the arrows or whatever for channel up and down,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009c,321,C,"Uh rubber is a soft material, I guess.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011c,762,A,Um I'm sure your personal coach will give you more information on that.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005d,1331,A,But I think the only option is to drop the uh sample speaker.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005d,54,D,"Or as mm few buttons as possible,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,971,A,"But just take a look at it,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012d,1254,A,"Have to write my report now, I guess.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010c,434,A,I I think we should just focus on one design and one concept right now.I'm,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009b,552,C,I'm wondering how we're gonna get uh we put fashion into electronics onto this device.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015b,9,A,"Um, and um,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1002c,428,B,But just kinda like a fused the plastic with rubber on the outside.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009c,330,A,"Thanks guys, um.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,703,B,Th it'd be,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003b,86,D,But with very,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015d,220,B,"Um and we're thinking to carry-on with the fruit and vegetable theme, the colour um combination just could just be named after different fruit,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002c,926,B,Uh I know that the designers are gonna be working with Play-doh on that.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005b,688,A,"You know they get thrown around,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000a,403,B,Um also important for you all is um the the product uh production cost must be maximal uh twelve uh twelve Euro and fifty cents.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005a,105,C,"And you could look into um basically how how it's made I_E_ like how you make it all in one, how what sort of materials are available to you whatever.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003c,821,A,"So maybe we'll just focus on the Google controller plus the fancy controller,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001c,411,A,"I think it's the box that should be spongy, banana's shape.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008b,175,A,"Well, then the Marketing expert can uh tell us something about the current market.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005c,229,B,But it's seven inches.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012d,129,A,Think I had the best solution that I came up with is just to s take out the speech recognition.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004d,116,B,But yeah that's um that's just like,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011c,869,A,More f more more decisions we made. Um Um,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007b,440,C,We should probably consult with our legal department uh.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007d,229,C,You also have the the the two other modules for the parental control,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002b,21,B,"Um they've also suggested that we um we only use the remote control to control the television, not the V_C_R_, D_V_D_ or anything else.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1002c,430,A,"Just a very thin sorta sheet for a a grip, sorta thing or for",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,569,A,"A menu button, maybe.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007a,253,D,"And then you have another one, you slide it out.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006b,781,A,Uh of course the U_I_D_ Mark will be uh focused on the user interface concept,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006c,703,D,"I would say buttons,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008c,919,A,"Well, you will read the minutes uh in the you can find them in the",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011c,752,A,Um then the corporate identity should be uh in the product.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015a,252,A,"Um, wanna make this um selling price of twenty five Euros.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005b,664,C,"And go to standby mode when you don't use it,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005d,925,C,"I think it's easier to use than a regular remote control,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009c,1075,A,And logo also on the front,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004d,149,A,Uh you mean,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011a,499,A,So we will go back to our own uh work.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006d,870,D,And the speaker.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006d,1075,C,"Right, so we have to complete the final questionnaire and meeting summary when they send it.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013a,126,A,"And this remote control has to be sold um we're to sell it for twenty five Euros,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006d,547,A,And one five.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002a,382,B,"Um for user interface, technical functions,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009b,297,C,A little sticky pad to stick on top of your uh television.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008d,214,B,The the there's no fu,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010b,523,A,Phase two is the conceptual design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004c,366,A,I think that,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012d,827,C,Oh. Oh. Yeah.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003c,884,A,"And you will have next time to show us um modelling a cl a clay remote control,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013c,737,A,"And they actually want a look and feel design, user interface design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008d,827,A,Are we sure this is double-curved?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008b,426,A,But we're not gonna work with teletext,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,580,B,Talking of which maybe a scrolling function is not not too bad.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,768,B,I'll put some on paper,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005d,1285,A,And then you can keep the curve.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007c,703,A,"Come up ki you know, be ab for the next meeting be able to come in and show us some some i some physical ideas.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003d,815,B,"One s one scroll wheel, so",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009d,926,B,It was a high moment of the whole experiment.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,740,B,So we could stay with tha,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009b,1109,C,But you you can put uh two or three buttons under uh another section.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010b,520,A,That's for the next phase.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011b,764,C,"When you add uh speech recognition to your remote control, uh it's very easy to change uh the channel. That's one thing.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009d,1018,A,I'm supposed to do this final report thing at the end,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007a,166,A,"Selling price twenty five Euros,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,752,A,"That's called medium, or regular?",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1001d,41,A,And the cost ended to be ten point seven Euros.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005b,286,A,Um teletext does has become outdated since the popularity of the internet.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012b,357,A,S s we could we could make it dual function voice recognition and still have buttons on it um,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013d,562,C,It's the wind-up.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004c,839,A,"And you have to work on the user interface,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002a,385,B,"Um and uh marketing executive,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1000a,451,C,You need to record the channels.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005b,430,D,So we've got channel and volume. Um.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004d,602,B,Well we decided against the solar cells so,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010b,429,A,What controls do we need?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004c,842,A,Uh Marketing Expert uh have to go to product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1002c,737,B,"With a cradle, radio transmitters, and back-lit buttons.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008a,425,A,The technical functions design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013b,553,A,Um it has to have an enter key and of course the number keys.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006d,922,C,"And you can't change it once you're in there,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010b,266,B,So this is the internal workings.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016c,537,A,"So I guess the case would be plastic,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001c,11,A,"We have also button for volume, and to switch on off the T_V_.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009a,489,A,One of the things I I was gonna mention to you um you guys the designers is that um it m we probably need a rever it needs to be a universal remote control probably.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1007d,562,B,I think it's the same.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006a,365,A,"And try to make a uh the ones, make um to decide what what are the ones important and what are the one that we don't want.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010b,659,A,And you're going to do some trend watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005b,1314,C,I think it looks a lot more fancy if you use uh if you don't have any buttons on the s on on remote control.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006d,42,A,Okay. So um basically going with our trend of vegetables and we selected the colour and approximate shape of banana.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009b,277,B,With a simple command like locate.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010b,657,A,"The I_D_ is going to work on the components concept,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006b,779,A,You will focus on the component concept um,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002c,937,D,"What if it was flat and you just spun it,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010d,386,A,We've got eleven point two.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010b,507,D,Just sitcoms and stuff.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,840,A,"So we're gonna have like a menu button,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013c,763,A,"Uh Steph gets the user interface design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009d,172,B,But we just went for a classic rubber button,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1000b,916,B,And y you will try to get more specific uh user interface content,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011b,661,A,Dual channel watch.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009a,512,A,I need you to tell us what um we what the user's gonna want.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004d,239,D,Because have you thought about configuration and all this kind of uh stuff?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009c,477,C,"Why would you put it uh then,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015c,401,C,To make it more simplistic.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002b,880,B,And marketing you're gonna be thinking about trend watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004b,685,A,Um so you have to work on the component uh concept.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007b,282,A,"Yeah, of course small.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006b,783,A,And uh our m Market Expert Sammy Benjo uh on the trend watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010b,385,A,And then we'll close up the meeting.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016c,562,A,Corrine we'll want a product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007c,694,A,"Um Gabriel, you're gonna be working on, you know come up with the the user interface design.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003c,36,C,"Um n next I will explain one by one,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1002b,192,A,"So I I still think if it's cheap enough functionality-wise to include, it really should be in there.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009a,199,D,I should have made mine a white rabbit.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006b,426,A,I think we will only concentrate on T_V_ for the moment,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010d,458,C,"Uh, I don't think it's a very special colour.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005d,1497,D,Y yea the scroll wheel is dropped.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015a,279,B,"It's always, where is the remote control?",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008c,927,D,"You'll see in you email, I guess.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008a,162,A,We'd like to sell it for about twenty five Euro with the profit aim of um fifteen million Euro um from our sales,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013c,739,A,Marketing they want product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009d,341,D,'Cause th there are some things we might have uh bi might have forgotten.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009a,290,A,Very cool. Mm.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009b,273,B,I think it would be possible to uh combine the locator device and the voice recognition technology.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003a,56,A,And people would like to to buy.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007a,204,B,"But th the main idea I wanted to s I wanted to say is that um there should be a function, instead of choosing the ch T_V_ channel, there's a option you can choose, either T_V_ channels or or pr or the or the contain or the contents of the programme.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007a,172,A,It's gotta be can't cost any more than twelve fifty to make.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007b,367,D,Takes ages to work how to use.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008b,368,A,"You know, a lot of D_V_D_ players have some tricky settings with",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009d,383,D,I think unfortunately that's our best option.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015b,219,D,"Because we're trying to do so much, that if we're trying to make a unique, user-friendly, dadada, and it's also multi also multifunctional, um, we're gonna go over budget for one thing.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010d,106,D,"But we gonna uh do it here, they said.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007a,334,B,We will get information,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010c,753,A,"Okay, and right now, the I_D_ and U_I_D_, you two are going to work together on a prototype using modelling clay.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005c,133,B,But check the first one.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015a,84,A,I'm assuming that we should do that now.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003b,411,A,The user is not happy to read the,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005d,97,D,"But also we're gonna have the company name on the front, which is the little black kind of line in the middle.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002a,353,D,"When I think about what they are now, it's better,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006c,215,A,"Yeah, but mm.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1002d,399,D,Yeah yeah yeah yeah.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007b,124,D,We just make a small charger,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005a,12,A,"And uh I hope you will introduce yourself uh in a few minutes,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006d,868,D,"If I look at what is the most expensive things, uh it's the L_C_D_",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3011c,584,C,The titanium thing uh we have to skip it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005c,593,A,"Uh I think you should work together, s you uh Hamed and Peter, to work uh in a in a first prototype,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004d,489,B,"I can say, maybe there is a market for it, I dunno.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012b,1161,A,"Just keep in mind that the important buttons should be on top and either big,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008d,465,A,"But if we had all the buttons in black, and a design in and the outside in yellow, that'd be our corporate one",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006a,424,C,"But im basically you're looking at the working design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006c,807,B,I mean I suppose vegetable colours would be orange and green and some reds and um maybe purple,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008b,863,A,Um I'll make sure to put up um the minutes and the project documentation and including these PowerPoint slides.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005b,652,C,Um which is where I usually find mine.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000c,782,C,"Maybe it would be interesting if you could look um for the cost inventories of other devices, if you're using speech recognition or something like that.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007d,441,A,"What our what our project was was to come up with the product, basically.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005c,777,D,And on here.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009b,688,A,And if if that's gives you a little bit of sta status information.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010c,266,D,To get a feeling for this.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009b,709,D,No not clickable.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1000d,884,D,And people can still decide to use the cheaper one,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010a,223,A,"And U_I_D_, the technical fun functions design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3010b,533,A,"Your individual action, you can find them in the email.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007d,718,A,Uh the teamwork was very very good.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002b,481,B,"Okay, so fifteen to thirty five, look fairly young.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010c,677,A,You two stay here.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009c,883,A,Maybe a a cheap voice recording.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005b,459,A,We're going for an L_C_D_ screen?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003d,489,D,"So, which number?",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000b,689,B,So that's w we should make our our our R_C_ as trendy as possible,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002c,295,D,"It's a shame the cable wasn't just in the middle of the table,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011d,445,A,"I'm here, I'm here.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,287,C,I mean that that's also a good idea.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005d,224,C,"My name, my job.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012d,390,A,So I think it would be a good idea to keep the curve,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006b,788,C,"And some sort of summarisation,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005b,738,D,If it's not too expensive s I think it's a good gimmick.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,1282,A,"Yeah, just look at the possibilities then,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006c,724,A,"Um Mark the user interface design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,693,B,You'd want it narrower than a mouse though,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013d,598,B,"You can do a banana in single curve,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,477,A,Um Minimal number of buttons.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,708,A,You're watching trends,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2016b,562,A,Channel up and down.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004d,222,C,"So that this button fo is for teletext which is usually also the case,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009b,1214,A,And uh we'll have to decide s things on our own I think. So,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,852,A,"And uh pa play play with a bit of Plasticine or play-dough,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013c,635,A,So the consensus seems to be use the kinetic if it's at all possible.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012c,46,A,Kendra the uh ho how the the user actually uses it,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,851,A,Kate and Kendra now go away,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002a,379,B,"Um so inbetween now and then, um as the industrial designer, you're gonna be working on you know the actual working design of it",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008b,144,A,Thank you very much.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009c,313,C,"So we uh we do have to consider uh of we have to use a more advanced chip,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006b,786,C,"What we have to do now is to go back to our little places,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002d,231,B,And that's because of cost restraints is it?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,415,A,And manufacture this cover separately.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006a,314,C,"And that's selling them on the international market, not just in the U_K_.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009d,239,B,"Well f for as far as I can see, three of us agree",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1007a,23,B,The v very,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015d,217,B,"But we're thinking that, seeing as we're having it in interchangeable casing anyway,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016c,560,A,Manuel you'll be working on the look-and-feel design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008b,775,A,"But I'll try to make sure the first one will be in the folder too,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007c,78,C,We can uh see in our uh R_ and D_ uh if the kinetic metal is sufficient to provide enough energy.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006a,366,A,And um m maybe more in the technical parts what uh do we want to do.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009b,443,A,Based on what sh on what you guys have all said to me let's go for a plastic built or uh b plastic cased,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006a,426,C,"You're looking at the technical functions design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005c,579,A,So we add also the speech recognition device.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016c,559,A,Um Ryan you'll be working on the user interface design. Um,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015c,936,A,"Poppy and Tara will have to work together, using modelling clay.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015c,400,C,"I think we're gonna go with the command interface anyway,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006a,177,C,Like the phones and these things we c yeah.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008b,859,A,Um after the meeting we're gonna each complete a sks um a questionnaire and a summaries summary.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,44,A,"Whether we p um go for voice, buttons, or or a bit of both.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005b,288,A,So that's uh the first thing we I think we should pay less attention to uh teletext.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001a,38,A,Do you have any idea of which animal you want to show us?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013c,210,B,Because I think it would give you um maybe bring this discussion back to Earth of what we can actually physically do.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007a,439,D,"So, do we take these off?",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012c,780,B,You can still i incorporate the voice with with less buttons.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004b,687,A,"Uh you have to work on user interface,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002a,81,B,I don't know what mine is.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003c,402,B,Don't have a the the,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006d,828,C,We're gonna have a beep.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1007d,244,C,"We also have this module for uh old people with big buttons, clearly labelled,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003c,860,A,"So you will have to work on the look and feel design, to have the easy to use, powerful and fancy remote control with some added value such as the uh simple vocal commands recognition.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011b,988,A,I'm sure the marketing expert will receive uh t uh you will do some trend watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015b,115,B,"All you need is just the heat, so they self-destruct themselves.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012b,93,D,Um uh fifty percent say they only,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,596,A,Well this is just what how I would go about it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005a,111,C,Shapes and colours and um basically how to make it attractive.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012b,858,A,We could do that.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009c,106,B,"Um, of course",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010d,287,A,"This is where we need to make a final call on if it's a lithium or do we wanna go triple A_s,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006c,895,C,"And a curved on one side case which is folded in on itself, um made out of rubber",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010c,533,C,"Well, that depends on what the energy is needed.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016d,454,B,"That's the advanced chip-on-print, yeah.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008d,1314,D,"I think we gotta fill out another questionnaire, to be honest.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3010b,344,D,Um well th uh that's my second point.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005c,452,A,So we are agree with the banana thing?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,1027,C,"So then it's uh very handy to to scroll down,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008a,342,A,And probably email those out to all of you. Um just including all the things that we talked about. Um.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006d,709,D,But we could just have some some very very easy device that just beeps.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013d,754,A,"I have a final report to present,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007a,335,B,And then we'll come back in.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013d,286,D,"Mm, yeah, price.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015c,887,D,"Um, relevance of two.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,1462,B,"And that that now twelve Euros is the is is the price,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003c,864,A,"Uh you will have to work more, Baba, on the um spongy way to to add spongy um touch to the buttons",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015a,359,A,"Um, you will get specific instructions, um, of what to do in the next half an hour.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005b,535,B,"So we we could p what we could probably do is to keep also to keep uh keep the L_C_D_ and all the buttons and stuff,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009a,508,A,"Um and I'd like the um Industrial Designer to get ge think about what needs to be done, like what the basic function of it.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,45,A,"Uh and then uh, you know, f for the next meeting Kate will be looking at the the the s the look, feel and design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010c,379,D,"I think if we had a a locating device with the small one, I think that seems way more advanced.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004d,630,C,"So we have the regular chip on the print, which is one.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005a,514,C,"The Industrial Designer will take a look at the working design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015a,352,A,"You'll be beginning your, your working design.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003c,826,A,And L_C_D_ buttons.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008a,346,A,"Yes, I yes, I think I can.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008c,925,C,What are we going to do now?,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015d,620,C,"When you press the alarm system, the lights behind the and it'll vibra",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012c,859,A,And um Andrew n can go away and th th think about how we can uh actually market this as a concept and not j not just a uh um a a simple remote control.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005a,148,A,We expect a production cost of maximum uh twelve point fifty Euro.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005b,609,A,W In my opinion we should have only useful thing,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010d,46,C,"Yeah, the buttons.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008a,384,B,"I I uh, no I think it",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,407,A,Have we decided on whether,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008b,533,A,Do you uh have you have you think about tha thought about that? How we can what the extra touch can be.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012b,728,A,We're looking at a radically different shape.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004b,520,A,"We need to have um um remote control which is fanc fancy,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001a,242,A,"And also um I will ask the Market Expert to uh try to find out what are the absolute requirements, what is absolutely needed in a remote control uh for the user.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005a,110,D,So you want me to look at shapes and everything you said?,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010b,581,A,"So we've simplified, we don't need all those um play, fast-forward, rewind,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005d,1095,B,"A battery. One battery,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005b,60,B,"And what we got was, we found that if you uh, what they th what problems they are having with different uh remote controls available in the market.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004d,60,B,The T_V_ yeah.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,281,C,"So rubber rubber keys, yeah.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006d,1076,A,Was there a questionnaire already sent?,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005b,389,B,So so we keep all these all these buttons.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008b,773,A,"I had some problems with uh the digitising the the first minutes,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3010c,226,A,Maybe you can look how how much it is for the L_C_D_.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005d,2076,A,"I think we also have to go to our own rooms again,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011c,788,A,Traditional batteries uh and solar.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006a,423,C,"You'll be getting specific instructions once you go back to your workspace,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009d,1019,A,"So I'll put all that into the final report as well, or as much as seems like",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008b,408,C,But how wi how will you be able to handle a whole market?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005b,728,C,"So we'll go with speech recognition, yeah?",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010d,126,D,The first uh on each item.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012b,633,A,"You have to come up with a components concept,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005c,826,A,Everybody's searching in his data.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009d,257,A,"That's very, very good work.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,885,A,Um did we decide on a chip?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,1125,D,I have the uh,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012c,389,D,"'cause you could have like, I dunno, it looks like you can c control the volume with your thumb,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009d,626,A,I I got this spreadsheet.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,1375,A,"I think, unless we can really drive these prices down we need to get rid of the L_C_D_ display.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006c,759,D,"The case would be rubber and the the buttons,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013d,688,C,"So much better just to go and, you know, this is it, this is what we want.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,880,A,And you two are going to work together on a prototype using modelling clay.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009d,156,C,"That's basically what we were thinking about,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009b,609,A,And the minutes that I'll do it in a second,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009d,1207,D,I feel watched.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,878,B,"Um for uh our Industrial Designer, you're gonna be thinking about the components concept.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013c,558,A,And have it in yellow.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010b,517,C,And uh we don't yet have to decide what the remote control would look like? Or,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007c,51,C,"Okay, it's uh",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015b,564,A,"Another thing that might um affect other decisions is that um the management feels that teletext is outdated, because more people are using the internet now.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001d,357,A,And make i make profit.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012d,1031,A,I couldn't do any research myself,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,272,C,So we want it rub rubber double curved.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015b,674,A,I think we should definitely go ahead with the alarm system idea that you had.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3011c,761,A,"And for you, the product evaluation.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007a,324,C,And uh to uh reflect about it,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003b,630,C,"Think it's a re reaction remote control, so.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005c,917,C,"Because yeah, it doesn't matter where the microphone is.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012b,1256,C,That's almost undoable.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015d,976,A,"Um, we're using plastic and rubber,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006c,727,A,Uh you will work together uh on a new on on a prototype using modelling clay.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3010d,468,D,If we would have uh uh normal buttons instead of uh the joystick. For up down left right.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003b,656,C,And the User Interface Designer to work on the user interface concept.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007d,279,B,"So when you finish watching your T_V_ and you the you t you turn off the T_V_, uh and then there's this message coming out that uh please put that back to the charger,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005d,589,C,Give me more.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005c,165,B,So at least seven to seven.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,112,D,Like um h heavier? Larger?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,865,A,And it would actually help with the component build as well.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013d,752,A,"And we've therefore we have to do the final questionnaire and do the meeting summary,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007d,717,D,Yeah that's right.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008a,286,A,The selling price of our remote control is gonna be twenty five Euros.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010c,445,A,One that way.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003c,882,A,So you will have Baba and David Jordan you will have to work together on the prototype,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010c,744,A,"The I_D_ is going to do the look and feel design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010a,227,A,"And the marketing person, that's Courtney, is going to do the user requirements specification.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005c,608,B,"Or we can do something, we can design two three shapes and we can have a public survey, let the public choose what they want.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1000a,516,C,"And uh, you'd need the usual ones, like the changing the volume, changing the the channel",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012c,671,C,I was sort of mm kinda picturing like maybe um a shape that's almost like a mouse.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006c,904,C,And be in bright vegetable colours.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1000a,515,A,Mm. Yeah. Oth yeah.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000b,915,B,Uh m maybe it is good when you try to find out which components you therefore need,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007c,752,C,"Mm, I think we all know what we need to do now.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004b,651,D,Because with the L_C_D_ you need more requirements.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,369,D,"That would be like if we use something like the space material or the L_C_D_ screen, things like that.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009a,562,A,Well it's just uh about our first ideas now,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015b,854,B,And I think that's un unique as well.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010b,514,A,I think that's enough for the next phase.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004c,77,D,"No no, not not yet, not yet.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,179,B,"Um, so so far, just to recap you've got volume and channel control and",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009d,103,C,And then we have the m,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012a,316,B,"Do we want people who are disabled in any way to uh, yeah, to be able to use it as well?",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008a,447,A,I'm gonna make some minutes or take some minutes.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003c,490,B,It's not this one.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016b,566,A,Um a mute.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1007c,407,B,"And also the scroller button, how much will it cost.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009c,818,A,And um Ron if you can,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,96,B,And the custom-designed will give us much more flexibility,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,751,B,So regular chip.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009c,459,A,Pick two of three.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,690,A,"This uh look and feel thing, though that's not a technological innovation.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015a,354,A,"Um, U_I_D_ the technical functions design will, will be worked on the next thirty minutes.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013d,774,A,"Thank you, Melissa.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005d,135,D,So there we go,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016b,591,A,Like a wheel on your mouse.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1007c,642,B,Check with the v R_ and D_ department the capability of recogniser.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2016b,561,A,"Uh you've got volume, up and down.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002a,386,B,"You'll be just thinking about what it actually what, you know, what requirements it has to has to fulfil",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009b,611,C,I've put my files in the shared folder as well.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007c,395,B,Ask our R_ and D_ department.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008d,1357,B,"No, no, definitely not.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007d,711,D,And the leadership was excellent.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006b,873,A,Let's to think,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011a,502,A,Or your personal coach will probably email you about th it.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005b,736,B,Glow in dark.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005d,53,D,"So this is the um non to non uh no buttons one,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003a,62,C,Yeah. I I hope so,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015d,221,B,"Like banana could be black and yellow, watermelon red and green,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009c,661,C,And then the front is made of plastic.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004c,840,A,In fact you two you have to work together to model the first uh f first prototype.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2016a,489,A,And then marketing will look and see what uh what people want.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009a,612,A,But y you can have uh of course different between D_V_D_s and televisions and between,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008d,834,B,It's single curved.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009c,1140,D,So uh a little corner of titanium.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008a,70,B,What is your name?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006d,208,D,What a design.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000c,786,B,Maybe you can start evaluating uh their work somehow.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,742,A,I think we d I think we decided that w we're actually going down both routes.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006c,865,A,You can pretend that it's uh titanium.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006c,737,C,"Just spinning and not scrolling, I would say.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009c,891,A,"Industry designer,. User Interface, Mike. You're going to work together on a prototype drawing on the SMARTboard.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008b,602,D,That had like the main buttons,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006b,184,A,That it's out of date now because of internet.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003c,868,A,And try to find maybe a nice shape for the wooden remote control.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008c,924,A,Because I'm will now type them out.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011b,303,D,So we might want to build in a feature to uh support them. Some uh audio signal. Like uh home phones.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,1102,B,"Could you post some other essentials of what people want,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011d,844,A,We need to redesign uh the product.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012a,237,C,"It hunts for prey,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009b,610,A,And put them in the shared folder for later reference.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013a,131,A,Um the production is to only cost twelve and a half Euros per item.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006c,742,C,"And we want some themes like fruits or vegetables,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003c,853,B,"Yeah, simple ones",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008d,607,D,"I mean it's a mango, come on.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011c,147,A,"You could make a few v very colourful ones, and uh a very traditional co cover.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015a,356,A,"And, um, we need the user requirements from the manag",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002a,429,B,"Right, okay, we'll that's that's the end of the meeting, then. Um",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009c,821,A,"Um, and if you can check product evaluation with m some pilots and stuff.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006d,890,D,"So, but if we select the hand dynamo it's okay,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,1098,A,"If you have some financial information that that'd be nice,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006a,313,C,Um and with that we're aiming for a profit of fifty million Euros.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008a,258,C,And you can have them at home.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005d,386,B,Uh mine needs also this.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007d,84,D,But then you can learn to use your right h,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004d,773,C,"And uh that much money will be required for the base station, which is not there.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004c,582,B,So that's something we have to keep in mind with the actual physical design is to keep the the speaker close enough to the outside.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016a,402,A,So then we forget the ball.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,928,A,"Um, you'll be working, Poppy will be working on the look-and-feel design.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009a,509,A,Um U_I_D_ well yeah you right g your assignments are up there,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005c,793,D,Plus minus plus uh,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002d,175,B,Okay channel tuning.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006b,830,C,"As to where we're going from here, you're going to look at the components concept.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009c,822,A,"Um I need you guys to work together on making a prototype, um using um prototype building materials um.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008b,864,A,"If everyone could do that as well, that'd be great.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010b,229,B,"We need a power source, we're gonna need a smart chip if we're gonna make it multi-functional.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008d,262,A,I think I'm leaning towards the potato.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006b,541,A,"But uh still, if if you can go back to that slide",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009b,607,A,I'm gonna save th a copy of this in case you guys need any reminders.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008a,418,A,"The the Industrial Designer will w or the working design, of course,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008a,195,B,It's a little bit light.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008b,792,C,Which are kind of hidden away in some way,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005b,280,A,Okay. It's a a price matter.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2007c,359,C,"So, the key layout and design are really crucial.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005c,45,D,Um so hopefully our remote control reflects that s in some way.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006d,951,D,"It's not recorded, is it?",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011c,871,A,"The scroll-heel. Yes,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007b,573,D,Are we are we finished ahead of schedule?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016a,411,A,So that it were um,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006a,96,D,So. Twenty five Euro for a remote control.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008b,866,A,"I_ um I_D_ Industrial Design you've your components concept,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003b,654,B,"Component component, yeah.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008d,1115,A,So we're gonna use the simple chip.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002d,969,C,"Yeah, got the email.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006c,429,D,"Oh, you don't? Yeah. You don't have your remo",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005b,567,C,A button is better.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001a,227,A,Yeah. We have to ask the quest of that's uh design to the uh Industrial um Designer.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005c,796,A,"S I guess we decided on material,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007b,181,A,"Doesn't have to go through a wall, because you're not gonna be looking through a wall.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006b,587,D,"Yeah this this is not unaffordable,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008a,314,A,"Um the industrial design, Alima will be doing um the working design.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1000b,469,C,So what's the user is going to see from the outside,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006c,725,A,And uh Sammy uh the product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002c,541,B,So something quite curvy?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006c,933,C,Um the User Interface Designer will work on the user interface design,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004d,96,B,And this is the uh the infrared uh port.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012a,62,A,And that's basically what we're gonna do.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010b,274,D,Um yeah okay.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008b,477,A,"Um and finally there's more marketing, I think, um, our corporate image has to be recognisable.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012d,35,B,Uh we got a microphone there which for all the voice commands,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001b,786,A,But eight months is really long,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002c,935,D,"Yeah I think the jog dial,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,462,C,"I have to check that out,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006b,837,C,"You'll be looking you'll be looking at the user interface concept,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005c,349,C,Uh when I saw your d,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010c,187,A,"Hmm, yes. But then. Yeah, then you go one down one up.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007a,21,B,You see the email?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000c,802,B,And further instructions will be uh will be sent to you by uh by email.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005d,28,A,So you can leave that wherever it is.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1001a,240,A,"So then I will ask the User Interf Interface Designer to to think about the point we discussed like the number of buttons, the the fact that is lighted or not, things like that, and what would be convenient for the user.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015b,48,B,So we need to think about how we could bring this in um technically.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012c,441,D,"Uh exactly, yeah.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015d,869,C,Oh that would be class.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009c,707,A,"Titanium back, plastic front.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009d,353,D,The titanium might be uh f for older people.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008a,267,B,"Don't mess with my birds, yeah.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012a,120,A,We want to m make an overall profit for the the company of fifty million Euros,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012d,30,B,"And if you're you know pointing it like that it can send it,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,950,A,"Um the Interface Designer, um I would like to the next meeting I would like to receive the uh components concept.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,566,D,"Yeah, you probably are right.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005c,444,A,"Uh or sponge, I guess, isn't on there, right.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008d,1312,D,"I don't see why, but",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,1366,C,I'm just asking.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005d,573,C,He's a tough cookie.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006c,722,A,"Which i which are for Rama uh wil design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012b,1520,A,"Just to do research into both, w what it costs and what it takes for space.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007c,699,A,Um and I think you are gonna get a chance to play with some clay.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007d,300,B,Maybe we can improve more on the design but,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003c,328,D,Or you you still have the possibility to use buttons?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1001c,255,C,"Well, wou wou",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002c,923,B,"The next meeting's gonna be in thirty minutes,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005b,911,D,"Yeah, yeah yeah yeah",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009a,626,D,Are we going w uh with the front uh fronts uh idea?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001a,215,A,"That's a good idea, that's very original and that's can uh improve.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004a,67,A,It would be very funny for us.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000a,597,B,"Well, uh, you wor yes, work on a design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009c,1235,B,We've done too much in the previous meetings.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006c,56,A,"Right? So that's the important point here,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016a,196,A,"Marketing, you could s find out what is the most universally um appealing remote control out there.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012b,602,A,"For example, if your buttons are faded, after I mean if you make a durable remote, they are faded, you can just buy a new cover.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010c,687,A,It has to be ready in the next meeting.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3005a,499,A,Um the Marketing Expert will uh will take a look at the user requirement specification.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013d,365,D,As a banana.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007d,220,B,"For example the L_C_D_, you can take it you can put it put it back in, or you can use the other one,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1002b,541,D,"Now uh in my opinion we need to give them a package back, okay.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012d,471,A,Because we didn't know what it's gonna cost anyway.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013c,764,A,You get product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005c,587,A,"Um, so uh the the Industrial Manager uh will uh will work on the look and feel design.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012b,455,A,Like you have a little,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008c,920,D,In the shared folder.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005b,588,A,"A microphone by the T_V_ speaker and a transmitter there that sends back to your remote,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003d,614,A,But I d m I think that it will be good to do some more work to transform this into a pineapple.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005a,221,A,"Uh the the interface interface developer will work on the on the design of the remote control,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008d,259,B,"Is that where people are leaning then, the potato?",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006c,936,C,And you will get extra instructions from your personal coach.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007c,392,B,And also the cost for the speech recognition.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015b,58,B,"Um, so that would work.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008d,930,A,But we can,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1002d,230,D,We're wanting you to uh find our product so we're gonna give you a good product at a fair price.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1001c,406,B,So we will just use a a standard battery?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010b,331,D,So the the first group is bigger.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012b,395,A,"And one thing that should be important is that the corporate l colour and slogan are recognisable,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,636,A,"You should do some trend-watching,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009b,250,A,So maybe this we should look into this younger demographic.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009a,6,B,Guess I should probably try to sit up straight.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010a,160,A,Not too heavy.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005b,590,D,"The most important things on a f on an on an uh remote control are channel selection, volume con selection,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1000b,920,B,And uh maybe you can look on on what trends are in this uh in this type of market.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004c,18,A,So I hope uh that your respective pr presentations uh will help us.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008b,182,D,The working method um,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000a,416,C,We have to make,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009c,1171,B,Well we can uh erase an animal I guess.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,956,A,"User Interface Designer, uh Roo, I would like to see the user interface c uh concept.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011a,195,A,"And um the production costs should not be more than uh twelve Euro fifty,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013b,674,A,"For you, Steph, to do the user interface",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008b,774,A,"The the s the next minutes won't be a problem,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006b,857,C,W before lunch we just have to complete the questionnaire and some sort of summary.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1002d,298,C,Beep beep beep.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003d,774,A,An but we have integrated scroll wheel with push dut button.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010c,483,A,"I think we should just do um the recognition for when it's lost, you know.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1002c,5,D,So do we need to re-train Mike on how to put his mic on?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012c,856,A,"Um and actually put what we've discussed into something uh I was gonna say concrete,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2016d,41,B,Can try to plug that in there,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005a,541,D,I have one question.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004a,187,A,"So um you have to work on the on the working design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009c,374,B,Um the buttons for screen width and general settings and uh and that kind of stuff,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001c,398,A,So we have to take some decision on this aspect.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016c,564,A,Maybe and and get us a prototype.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009b,555,D,It'll have your your carrier provider name come up first like while it's loading,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016c,563,A,And the two of you get to play with the uh modelling components and uh,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012b,180,D,M we can maybe even start to cut down on or,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005d,45,D,"Um one's based on the banana, one's based on the tomato",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009d,413,D,"Yeah, I agree.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012d,53,C,"And so we figured it would be kind of you know a light weight plastic,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008c,102,A,"Well, it's a possibility, too.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013c,723,C,"Like four buttons, up, down, left and right with enter in the middle, that will correspond to a menu on the screen.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009c,173,C,"Uh the buttons of course rubber,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012b,1533,A,"Yeah, let's think of a name, okay.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012c,466,D,F like it's in if if fashion,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011a,296,C,"Yes, I think it should be something like that.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013b,673,A,"Um your individual assignments are for um Kate to do the components,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3012b,1183,A,"We don't want we want very little buttons, just the buttons you use a lot.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006d,37,B,It's a r working prototype.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003b,547,C,"And also we want the image of the uh um real reaction be recognisable in the product, such as the colour and s the slogan.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002c,323,A,So um you know it's just a matter of working out space.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008c,659,A,"But not af that you can switch fronts afterwards, that's also too much.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003d,273,A,Let's say it's a pineapple now.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,720,C,Uh got a single curved uh rubber,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1002c,727,A,Thirty five to fifty Euros is our sales bracket okay.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2005d,416,D,"It'll be made out of kind of a rubbery latex, new material that we've got.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008c,910,D,Something like that.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004c,838,A,You have to uh work on the look and feel uh design,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006c,934,C,And the Marketing Expert is going to work on product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008a,260,A,"So maybe have like one remote that has the main functions on, off, channel changing, volume, and another rote remote with all the special things.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,692,D,I thought that was a quite good,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005c,490,D,"I think if we if we have a spongy layer on the outside of the banana then it's easy to make that,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006b,730,C,"Even automatic on off is also a bit problematic,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007c,150,B,But then we've decided that we going for rubber for the case material.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008b,862,A,After that we have thirty minutes of individual work.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003b,263,A,"I don't think well, yeah, I don't think he would,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005c,287,D,"'cause I think we're definitely going for the speech recognition,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008a,280,A,I'll look into that.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009d,1011,C,Yeah well a lot of documents are Yeah.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002d,348,A,And the advanced chip goes away as well.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008b,725,C,I think the product appeals across a quite a broad range of ages.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1002c,768,A,Okay so you guys will be getting your modelling done now and uh,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005c,548,B,But we should we should take care of these two two things.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015d,653,C,It would have to be in the market,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006d,931,D,"Yeah, yeah, yeah,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002b,822,C,I think we just say that it was gonna be the the most basic stuff possible.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1005c,459,A,"So, the last point we decided it's infra-red, I guess.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009c,923,A,"Uh I don't know what product evaluation exactly means,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004c,764,A,And your tur turbo turbo uh button.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002a,229,B,"Well twenty five Euro, I mean that's um that's about like eighteen pounds or something,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,584,D,"Um, the temporary light-up idea, sounds like we're gonna stick to that.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006b,878,A,I think that could be in the component uh concept uh.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,845,A,Uh are there other things about the market we should know?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010d,536,D,And then uh we move the the colour.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012d,529,A,Maybe you can hear it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009b,737,D,"Alright, we go with the L_C_D_ screen?",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013c,761,A,"Um the look and feel design is for Kate,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006a,286,C,And if I'm left-hander I use this switch to follow the main operations.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,873,B,"So we're just going for power, channels, volume,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004b,688,A,And you have to go through a trend watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007c,391,C,So we're we're not gonna have any sort of display I think uh.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3011b,588,B,It's just an easy uh way of of a round button what which can be pushed in four directions. Instead of a stick.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3010b,462,C,"To move up, move down.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015b,925,A,And now it's up to designing.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006c,747,C,"But if you've got a if if you've got a flipped thing, effectively it's something that's curved on one side and flat on the other side, but you folded it in half.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004a,189,A,"And uh you have to work on us user requirements specs,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009b,401,C,"So we have to uh change a little bit uh to that,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015a,242,D,"Uh, what do we",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013c,293,B,"But um I'm gonna come back to the advantages of titanium,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3012d,939,A,Uh only if you uh check the notes or press done. Then it um then you can then it exports to Word automatically.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009c,537,B,"But I think just to keep people from getting annoyed,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012b,709,A,"Sorta tenth of a second, no matter how long you press it for,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,197,C,And make sure that we include that we've included all of those,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012b,36,A,The n the new requirements are um the the management team see that um teletext is no longer of any importance given the uh the rise of the internet.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007c,523,D,"It could be something really really minor, you know, like",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1002c,748,D,Under the title of uniquenesses.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005b,604,A,And we could make an a a separate menu on the L_C_D_ uh screen for teletext.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007c,577,A,"Right, we're gonna go go back to um going with the kinetic thing,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008c,837,A,Most T_V_s have a menu.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010c,746,A,"I think you're going to get a lot of, I mean, the final say on what buttons get put",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012b,436,C,"And has quite a you know, fewer buttons.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1000c,679,C,"We can give them smooth keys,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015a,169,B,They know what they want.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015b,993,A,We'll have to do more research.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012b,296,A,"Or looks different,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005c,106,C,Uh will be chargeable with uh uh an option for a mount station,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,1152,A,"And especially notice that uh the Industrial Designer and the User Interface Designer are going to work together on a prototype drawing on a smart board,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1000d,1478,A,And see if we can drive the prices down to add a few more things in,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015d,173,B,Um we went for like a a circular design for the numbers,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001c,69,C,But I guess it could be,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010c,447,B,"Because we could produce, you know how cellphones have those overlays that you can change the colour.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006a,340,B,So the motto is um we put the fashion in electronics,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013d,575,B,"'cause we've just got push buttons,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005b,1273,D,"That one you can press on,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005d,1406,C,"You lose this one, you got eleven point five",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006a,427,C,"And for you it's the user requirements specification,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009b,1061,A,Alright so no button for that.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008b,867,A,"User Interface, the user interface concept,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008b,770,A,"We have lunch break, and then we have thirty minutes of individual work.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007a,346,A,I mean obviously everyone,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008d,846,A,Six buttons we have to have six buttons.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000c,708,D,And not too m too many keys of course yeah.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3011c,741,B,Uh but uh can't scroll-wheels uh work with one uh one-curved case?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010c,745,A,The U_I_D_ the user interface design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2010a,220,A,You're going to think about the working design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1001d,323,A,"So it's a good evaluation, I think.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009a,683,A,"Well our user interface you can uh maybe uh I don't know what your specific instructions will be, but uh probably about uh the precision of the buttons and and those kind of things and what buttons will have to be on the uh remote.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015a,126,D,"Uh-oh, we have a good artist.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006b,789,C,Which y you'll get immediately by email.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007a,322,C,I think that's the the things to do,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008c,879,A,"Um you each have things to do, look and feel design, user interface design, product evaluation,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2012b,760,D,Like in the email of television only. In fact they're in the constraints email that I got.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1002c,243,B,I think it's a bad idea frankly.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2012c,47,A,And and Andrew of course the the product evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1004a,192,A,"Um you will receive some information by emails, i as usual.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1005c,588,A,The User Interface uh uh Mana uh Manager will work on the user interface device.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006c,112,C,And this push buttons,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016b,716,A,Let's explore uh the the uh possibility of having the two-piece.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1001d,355,A,We we have the cost below uh our threshold,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006c,271,B,I thought you like it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002a,348,D,I remember when the first remote control my my family had was on a cable.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,162,C,"I tried to uh implement a picture here,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3010b,434,B,Uh the well um I think separate channels. So,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006c,935,C,"And as well as that, the two designers are going to work together on our prototype following those instructions that we've just come up with using modelling clay",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006d,537,C,Or a seven.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005d,2058,A,Because uh I have to write the final report now.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002b,818,D,"Yeah, that's good.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006b,425,A,Since we were targeting a really soon uh uh date for the the the um i issuing of this uh remote control,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010b,658,A,"Um U_I_D_ the user interface concept,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009a,66,A,Is y g,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009a,527,C,We can't kind of build it into other uh products.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007b,552,A,But you have to look at the product and instantly know that it's one of our products,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012d,794,A,Two is okay.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3008c,20,A,"But uh, from now on I won't use my pen anymore, so will be p just ordinary keyboard.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008a,421,A,The User Interface Designer,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009d,642,C,Well uh and what do they mean with curves uh again?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,1142,B,Given speech recognition I think w you should go for the less fancy chip.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3012d,1278,A,Could you guys draw me a picture of the final design to put on the cover of the report?,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011b,948,A,Um I will put the minutes I just made in the project documents folder.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008a,344,C,Can you e-mail your slides as well?,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015c,937,A,"And, um, your personal coach will give you the rest of the information of what needs to happen.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008a,426,A,And the Management Expert of uh the Marketing Expert. User requirements specifi,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007c,664,B,And then you just hit the button,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011c,753,A,I guess that is something for Roo and Sebastian.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006b,790,C,"Send me your presentations so that I can use them to make the minutes,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006a,250,B,But no screens on remote controls.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006c,930,C,"In the meantime, the Industrial Designer over here is gonna work on the look and feel design,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006d,663,C,Push what uh,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000a,604,B,"And uh you and you and uh uh uh well, think about requirements,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015d,328,B,I think the colour has a lot to do with it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1006d,254,D,"Yeah, of course.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005b,593,D,And power s power usage.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004b,213,A,And so they wanted so they want to um they would like to be restricted to T_V_.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002c,204,C,Um to research it I've um had a look on the the homepage again.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2015c,684,A,"Energy, we've decided on kinetic, right?",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008a,287,A,And our profit aim is fifteen million Euros.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2013b,675,A,And for you the trend-watching.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2013b,507,B,"I was wondering that,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000b,550,C,You can also think about having,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005c,393,C,Yeah I know what you Um.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,257,B,"I think it's the same as in the cell phone, just light in in the device that that shines on all the buttons,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2010b,634,C,"So we just have it like add a menu button then for the various things needed,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,712,A,Manuel you're going to work on the components for for what we're gonna use.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2007d,245,D,"Okay, first criteria, look and feel.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004d,86,B,And then you then you can you can f,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016b,720,A,And Ryan you work on um how how well they'll work with the us with the user. So both of those concepts.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003b,651,C,You will have as the I_D_ I don't remember what is industr Industrial Designer to put um pon,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015b,633,D,"So no L_C_D_, no teletext, and no voice recognition.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015d,51,C,And all the,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009c,814,A,"Nathan, I'd like you to work on just the basic look and feel,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006a,364,A,And uh I want you to mm work on these ideas,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2005d,136,D,And and um we have the banana-based one too.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009b,402,C,"Uh so that uh it becomes more user-friendly,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,105,C,"Uh the batteries, uh we also thought about that already,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006b,787,C,Complete our questionnaire,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1003d,213,D,"Uh I'll agree it's unique,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2005c,978,C,And what I would like you guys to do is work on giving me a model in clay.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006b,496,A,Uh current chan,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,1479,A,But that's all we can do with the restrictions we have at the moment.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008b,785,A,And we want um we want large buttons for the essential things.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007b,445,A,I'll see if I can get see if I can get hold of them for the next meeting.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008d,820,B,Let's have our buttons all be one colour.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004b,521,A,"Which is uh which is easy to to hand not too small, not too big.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002b,142,B,"And then actual numbers for channels as well, yeah.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009b,832,B,You want uh Yeah it it it must be a remote.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2013c,765,A,Um the two of you get to play with a Pla modelling clay um to do a prototype.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3011c,763,A,Um and uh the I_D_ and the U_I_D_ need to work together on the prototype drawing on the SMARTboard.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1006c,889,C,That user friendly,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005c,898,B,You can talk into the corner.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,11,B,We have a slight problem.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3009a,179,B,We want to erase it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008c,631,B,What do people think about this kinetic battery idea?,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2002c,962,D,"And also t plastic I've seen can get really textured, so you can get plastics that actually feel soft in your hand.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1003a,42,A,"I think it's quite good price, yeah.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005a,500,A,The User Interface Designer will work out the technical functions design.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2015b,107,A,"Um, so we'll have to investigate how much that will cost us, cost the company,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008c,782,A,"We don't really know what the difference is,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004a,188,A,"You have to uh work on the technical functions,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1000b,690,B,"But it should also be uh have a reliable image,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3008c,336,D,"B but that's great,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2012c,48,A,And uh Kate and Kendra will be producing a a model for us to uh to look at.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2009a,812,A,"I'm gonna put these initial ideas that we've got in the um project documents,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1000d,1446,C,"The speech recognition is out. Because of the budget, yeah.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2006b,812,C,That would be great.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003b,530,C,You won't had um buttons to just to manipulate yeah to control the recorder or maybe the garage door or things like that.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2009a,272,A,Do you watch the new season?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007d,569,D,"As our Programme Manager s Pro Project Manager says that without L_C_D_ it is going to reduce the cost also,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2007c,600,A,"Well, okay, it seems like the only thing that we haven't really finally um agreed on is its image.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3011b,447,A,"Um maybe Sebastian should have uh a detailed look later on and um come up with a solution,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3008d,589,A,You know what I mean.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007c,71,B,We we might check with our R_ and D_ department to see if they have this product ready for market.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2006d,69,C,"And it's the whole thing's made of rubber, is that",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016b,517,A,With the buttons being grey or black.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2015c,827,C,Just just the basic button functions.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008d,204,B,Stick it on.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005c,1032,A,And I think I would it would make even more fancy because you have another interesting thing on the side,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006a,111,A,Mm for a production cost of mm twelve fifty Euros maximum.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1001a,238,A,So so I will ask the Industrial Designer to find out more about this industrial design so any working any working function we have discussed.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2008d,640,B,I think all of them should have an R_R_.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1004b,530,A,And also to go to automatic speech recognition technologies.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3005c,556,D,Maybe it's better to to include rechargeable batteries,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+IS1006d,311,C,"Uh, still we need to cha",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+TS3005b,297,A,Which means that our uh corporate colour and slogan must be implemented in the new design.,decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3011b,643,A,"But I want um the kind of functions, for example uh th the most important are volume and uh programme selecting.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3011a,501,A,"And um, well, you know your o your individual actions",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+IS1007a,326,C,And uh discuss it in the next meeting.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009d,190,C,H What do you suggest I mean we do?,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1003c,599,B,"In fact, having them both will",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1007b,10,A,"And I think we don't need lighting adaptive,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2016d,518,B,It's hard to believe.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1005c,589,A,And the the Marketing Expert will do the first project evaluation.,action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+TS3009b,65,A,So it's not quite uh But well I have to do it.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1000d,566,A,It's just a normal whiteboard marker,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016b,668,C,"I mean I'm just just thinking maybe if it was um circular um with the sort of that sort of the sort of early idea we had, with the way that was more like that,",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+TS3009b,235,D,"So it's better to uh put our attention to the the design. So you can pick up and use it, than I think.",decision,derived_from_AMI_human_summary_links,decision,1,summary_salience_not_direct_utterance_intent
+ES2008a,317,A,"Um user requirements um, so you'll be hearing about different trends, uh about different things that people need,",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
+ES2002a,124,B,And very kind of affectionate,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2006b,360,B,And um the possibility of speech recognition and L_C_D_ screens in remote control.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2008b,840,A,"We have to think about um space in living-rooms, too,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2002d,728,C,"Oh right, about seventy, yeah seventy percent.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+IS1004a,171,B,"Which seems to a kind of a little strange if we don't know what the the product is yet,",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2016d,625,B,Well that's not my fault.,other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2010b,73,C,"So that gives you two different kinds, a more complex and more simple version.",other,derived_from_AMI_human_summary_links,discussion,0,summary_salience_not_direct_utterance_intent
+ES2009c,816,A,"Um, what are our broad constraints before we deve design a prototype.",action,derived_from_AMI_human_summary_links,action_item,1,summary_salience_not_direct_utterance_intent
