@@ -6,7 +6,7 @@ MeetIntel is a Python/Streamlit application that turns speaker-labeled meeting t
 
 | Name | Student ID |
 | --- | --- |
-| **Jai Venkat Rayapureddy** | 
+| **Jai Venkat Rayapureddy** | 700782045
 | **Shaik  Ameer Pasha** | 700782176
 | **Srinivas Reddy Pittu** | 700777009
 
@@ -80,10 +80,8 @@ python scripts/evaluate_qwen_ami_fewshot.py --split test --model qwen2.5:7b
 ## Datasets and processing
 
 - **AMI**: the `Jvachier/meeting-notes-extractive-v1` AMI-based configuration provides the three-class **summary-linked** experiment. The data-preparation and train/test scripts are in `scripts/`. Classification scores should not be presented as full structured extraction accuracy.
-- **QMSum**: large real-world meeting corpus used for transcript preprocessing and weak-supervision experiments. `scripts/prepare_qmsum.py` converts source JSON into speaker-labeled transcripts. The raw corpus and generated `data/processed/` files are not included; obtain the dataset from its official distributor and follow its usage terms.
-- **Zarn Meeting-to-Actions**: optional structured action/decision reference benchmark and scripts under `scripts/` and `data/benchmarks/zarn/`. Its meetings are generated; it should not be described as a naturally recorded meeting corpus.
 
-Check dataset terms and attribution before redistributing any derived examples. Only small prepared benchmark/demo files are included here.
+
 
 ## Repository layout
 
