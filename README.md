@@ -4,11 +4,11 @@ MeetIntel is a Python/Streamlit application that turns speaker-labeled meeting t
 
 ## Team information — fill in before submitting
 
-| Name | Contribution |
+| Name | Student ID |
 | --- | --- |
-| **[Jai Venkat Rayapureddy ]** 
-| **[Shaik  Ameer Pasha ]** 
-| **[Srinivas Reddy Pittu ]** 
+| **Jai Venkat Rayapureddy** | 
+| **Shaik  Ameer Pasha** | 700782176
+| **Srinivas Reddy Pittu** | 700777009
 
 
 **Course:** [Natural Language Processing / CS 5760]  
